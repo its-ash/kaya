@@ -1,0 +1,11 @@
+{
+  "id": "kaya",
+  "name": "Kaya",
+  "repo": "its-ash/kaya",
+  "package": "com.itsash.kaya",
+  "tagline": "Interactive human body symptom checker with visual zoom and offline English & Hindi decision trees.",
+  "description": "Kaya is an offline-first interactive symptom checker in English and Hindi. Tap any region on the 3D human body (front or back) to zoom smoothly into sub-parts, answer guided visual symptom questions through a structured decision tree, and view clear explanations, safe home care tips, specialist recommendations, and emergency red-flag alerts. All checks stay private on your device.",
+  "category": "Health",
+  "icon": "assets/icon/logo-1024.png",
+  "homepage": "https://kaya.itsash.in/"
+}

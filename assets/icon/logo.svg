@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E88E5"/>
+      <stop offset="52%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#00897B"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="28%" cy="22%" r="62%">
+      <stop offset="0%" stop-color="#80D8FF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#1565C0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bottomGlow" cx="80%" cy="84%" r="55%">
+      <stop offset="0%" stop-color="#64FFDA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00897B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E3F2FD"/>
+    </linearGradient>
+    <linearGradient id="ringStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#B2DFDB" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="pulseCoral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A80"/>
+      <stop offset="100%" stop-color="#FF5252"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#08244A" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bgGrad)"/>
+  <rect width="1024" height="1024" fill="url(#topGlow)"/>
+  <rect width="1024" height="1024" fill="url(#bottomGlow)"/>
+
+  <circle cx="512" cy="512" r="300" fill="#FFFFFF" fill-opacity="0.09" stroke="url(#ringStroke)" stroke-width="12"/>
+  <circle cx="512" cy="512" r="226" fill="#FFFFFF" fill-opacity="0.08"/>
+
+  <g filter="url(#softShadow)" transform="translate(512,512) scale(1.2) translate(-512,-512)">
+    <circle cx="512" cy="340" r="56" fill="url(#bodyFill)"/>
+    <path d="M 358 430
+             C 340 422, 322 432, 318 450
+             C 314 468, 326 485, 344 491
+             L 442 522
+             L 436 604
+             L 402 722
+             C 396 741, 407 761, 426 766
+             C 445 772, 465 760, 471 741
+             L 504 636
+             C 507 627, 517 627, 520 636
+             L 553 741
+             C 559 760, 579 772, 598 766
+             C 617 761, 628 741, 622 722
+             L 588 604
+             L 582 522
+             L 680 491
+             C 698 485, 710 468, 706 450
+             C 702 432, 684 422, 666 430
+             L 562 462
+             C 530 471, 494 471, 462 462
+             Z"
+          fill="url(#bodyFill)"/>
+    <circle cx="512" cy="526" r="46" fill="#FF6E6B" fill-opacity="0.22"/>
+    <circle cx="512" cy="526" r="24" fill="url(#pulseCoral)" stroke="#FFFFFF" stroke-width="6"/>
+  </g>
+</svg>
