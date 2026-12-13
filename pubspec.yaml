@@ -1,7 +1,7 @@
 name: kaya
 description: "Kaya: offline interactive 3D body symptom checker with visual zoom and bilingual English/Hindi decision-tree guidance."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.12.2
