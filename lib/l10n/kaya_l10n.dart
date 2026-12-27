@@ -50,7 +50,7 @@ class KayaL10n {
 
   String t(String en, String hi) => isHi ? hi : en;
 
-  String get appName => t('Kaya', 'काया');
+  String get appName => t('Triage', 'काया');
   String get tabCheck => t('Body Check', 'शरीर जांच');
   String get tabHistory => t('History', 'इतिहास');
   String get tabGuide => t('Guide', 'गाइड');

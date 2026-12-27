@@ -1,4 +1,4 @@
-# Kaya
+# Triage
 
 Offline bilingual (English & Hindi) interactive human body symptom checker built with Flutter and `../theme`.
 

@@ -43,7 +43,7 @@ void main() {
     await pumpRoute(tester);
 
     // Starts in English with Kaya title and body controls
-    expect(find.text('Kaya'), findsOneWidget);
+    expect(find.text('Triage'), findsOneWidget);
     expect(find.text('Front'), findsOneWidget);
     expect(find.text('Back'), findsOneWidget);
 

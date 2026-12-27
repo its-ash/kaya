@@ -32,7 +32,7 @@ class KayaApp extends StatelessWidget {
       listenable: services.locale,
       builder: (context, _) {
         return UiApp(
-          title: 'Kaya',
+          title: 'Triage',
           locale: services.locale.locale,
           supportedLocales: const [Locale('en'), Locale('hi')],
           localizationsDelegates: const [
