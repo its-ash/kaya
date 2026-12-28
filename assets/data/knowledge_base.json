@@ -177,6 +177,50 @@
           ],
           "startNodeId": "head_back_q1",
           "symptomImage": "assets/images/symptoms/sym_stiff.webp"
+        },
+        {
+          "id": "crown_scalp",
+          "name": {
+            "en": "Top of Head & Crown",
+            "hi": "सिर का ऊपरी हिस्सा (तालु)"
+          },
+          "hint": {
+            "en": "Vertex pressure, scalp tenderness, hair-root ache",
+            "hi": "ऊपरी सिर में दबाव, छूने पर दर्द या खुजली"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.5,
+            0.052
+          ],
+          "regionPin": [
+            0.48,
+            0.16
+          ],
+          "startNodeId": "head_forehead_rf",
+          "symptomImage": "assets/images/symptoms/sym_dull_ache.webp"
+        },
+        {
+          "id": "temples",
+          "name": {
+            "en": "Side Temples",
+            "hi": "कनपटी (दोनों तरफ)"
+          },
+          "hint": {
+            "en": "One-sided pulsing pain, jaw-temple tension",
+            "hi": "एक तरफ धड़कता दर्द या जबड़े से जुड़ा खिंचाव"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.445,
+            0.088
+          ],
+          "regionPin": [
+            0.38,
+            0.34
+          ],
+          "startNodeId": "head_forehead_rf",
+          "symptomImage": "assets/images/symptoms/sym_throbbing.webp"
         }
       ]
     },
@@ -290,6 +334,50 @@
           ],
           "startNodeId": "neck_side_q1",
           "symptomImage": "assets/images/symptoms/sym_swelling.webp"
+        },
+        {
+          "id": "thyroid_front",
+          "name": {
+            "en": "Lower Front Neck (Thyroid)",
+            "hi": "गले का निचला अग्र भाग (थायरॉइड)"
+          },
+          "hint": {
+            "en": "Front neck swelling, lump on swallowing, hoarse voice",
+            "hi": "निगलने पर गांठ, सूजन या आवाज में बदलाव"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.5,
+            0.188
+          ],
+          "regionPin": [
+            0.52,
+            0.66
+          ],
+          "startNodeId": "neck_side_q1",
+          "symptomImage": "assets/images/symptoms/sym_swelling.webp"
+        },
+        {
+          "id": "collarbone",
+          "name": {
+            "en": "Collarbone & Neck Hollow",
+            "hi": "हंसली और गर्दन का जोड़"
+          },
+          "hint": {
+            "en": "Tender lymph node, collarbone ache, radiating shoulder pull",
+            "hi": "हंसली के पास दर्द, गिल्टी या कंधे तक खिंचाव"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.44,
+            0.202
+          ],
+          "regionPin": [
+            0.34,
+            0.78
+          ],
+          "startNodeId": "neck_side_q1",
+          "symptomImage": "assets/images/symptoms/sym_stiff.webp"
         }
       ]
     },
@@ -389,6 +477,72 @@
           "regionPin": [
             0.69,
             0.58
+          ],
+          "startNodeId": "chest_wall_q1",
+          "symptomImage": "assets/images/symptoms/sym_sharp.webp"
+        },
+        {
+          "id": "left_chest",
+          "name": {
+            "en": "Left Chest (Heart Area)",
+            "hi": "बायां सीना (हृदय क्षेत्र)"
+          },
+          "hint": {
+            "en": "Tightness, palpitations, pressure or sharp rib catch",
+            "hi": "भारीपन, तेज धड़कन, दबाव या चुभन"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.545,
+            0.268
+          ],
+          "regionPin": [
+            0.61,
+            0.44
+          ],
+          "startNodeId": "chest_center_rf",
+          "symptomImage": "assets/images/symptoms/sym_emergency.webp"
+        },
+        {
+          "id": "lower_sternum",
+          "name": {
+            "en": "Lower Breastbone (Reflux Zone)",
+            "hi": "सीने का निचला मध्य भाग (जलन क्षेत्र)"
+          },
+          "hint": {
+            "en": "Acid burning after meals, sour regurgitation, food sticking",
+            "hi": "खाने के बाद जलन, खट्टी डकार या भारीपन"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.5,
+            0.312
+          ],
+          "regionPin": [
+            0.5,
+            0.68
+          ],
+          "startNodeId": "chest_center_rf",
+          "symptomImage": "assets/images/symptoms/sym_burning.webp"
+        },
+        {
+          "id": "side_ribs",
+          "name": {
+            "en": "Side Ribs & Underarm",
+            "hi": "पसलियों का किनारा और बगल"
+          },
+          "hint": {
+            "en": "Pain on deep breath, tender rib cartilage, band rash",
+            "hi": "गहरी सांस पर दर्द, पसली छूने पर दर्द या दाने"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.59,
+            0.295
+          ],
+          "regionPin": [
+            0.76,
+            0.56
           ],
           "startNodeId": "chest_wall_q1",
           "symptomImage": "assets/images/symptoms/sym_sharp.webp"
@@ -538,6 +692,50 @@
           ],
           "startNodeId": "abd_pelvic_rf",
           "symptomImage": "assets/images/symptoms/sym_burning.webp"
+        },
+        {
+          "id": "umbilical",
+          "name": {
+            "en": "Belly Button (Mid-Abdomen)",
+            "hi": "नाभि के आसपास (मध्य पेट)"
+          },
+          "hint": {
+            "en": "Cramping, trapped gas, bloating, early shifting pain",
+            "hi": "मरोड़, गैस, पेट फूलना या नाभि के पास दर्द"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.5,
+            0.415
+          ],
+          "regionPin": [
+            0.5,
+            0.52
+          ],
+          "startNodeId": "abd_lower_q1",
+          "symptomImage": "assets/images/symptoms/sym_nausea.webp"
+        },
+        {
+          "id": "left_abdomen",
+          "name": {
+            "en": "Left Abdomen",
+            "hi": "बायां पेट"
+          },
+          "hint": {
+            "en": "Left-side cramps, sluggish bowels, gas pressure",
+            "hi": "बायीं तरफ ऐंठन, कब्ज या गैस का दबाव"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.555,
+            0.425
+          ],
+          "regionPin": [
+            0.66,
+            0.55
+          ],
+          "startNodeId": "abd_lower_q1",
+          "symptomImage": "assets/images/symptoms/sym_dull_ache.webp"
         }
       ]
     },
@@ -640,6 +838,50 @@
           ],
           "startNodeId": "back_flank_q1",
           "symptomImage": "assets/images/symptoms/sym_fever.webp"
+        },
+        {
+          "id": "shoulder_blades",
+          "name": {
+            "en": "Shoulder Blades (Scapula)",
+            "hi": "कंधे की हड्डी के पीछे (स्कैपुला)"
+          },
+          "hint": {
+            "en": "Knot between blades, desk-posture ache, muscle spasm",
+            "hi": "दोनों कंधों के बीच गांठ, जकड़न या खिंचाव"
+          },
+          "view": "back",
+          "bodyPin": [
+            0.44,
+            0.255
+          ],
+          "regionPin": [
+            0.36,
+            0.28
+          ],
+          "startNodeId": "back_upper_q1",
+          "symptomImage": "assets/images/symptoms/sym_stiff.webp"
+        },
+        {
+          "id": "tailbone_sacrum",
+          "name": {
+            "en": "Sacrum & Tailbone",
+            "hi": "रीढ़ का निचला सिरा (टेलबोन)"
+          },
+          "hint": {
+            "en": "Pain sitting down, deep lower spine or leg-shooting nerve pain",
+            "hi": "बैठने में दर्द, निचली रीढ़ या पैर में जाता दर्द"
+          },
+          "view": "back",
+          "bodyPin": [
+            0.5,
+            0.465
+          ],
+          "regionPin": [
+            0.5,
+            0.78
+          ],
+          "startNodeId": "back_lower_rf",
+          "symptomImage": "assets/images/symptoms/sym_sharp.webp"
         }
       ]
     },
@@ -765,6 +1007,50 @@
           ],
           "startNodeId": "arm_forearm_q1",
           "symptomImage": "assets/images/symptoms/sym_dull_ache.webp"
+        },
+        {
+          "id": "upper_arm",
+          "name": {
+            "en": "Upper Arm (Bicep & Tricep)",
+            "hi": "ऊपरी बांह (बाइसेप और ट्राइसेप)"
+          },
+          "hint": {
+            "en": "Lifting strain, soreness after workout, radiating ache",
+            "hi": "वजन उठाने से खिंचाव या मांसपेशी दर्द"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.355,
+            0.305
+          ],
+          "regionPin": [
+            0.42,
+            0.38
+          ],
+          "startNodeId": "arm_forearm_q1",
+          "symptomImage": "assets/images/symptoms/sym_dull_ache.webp"
+        },
+        {
+          "id": "back_shoulder",
+          "name": {
+            "en": "Rear Shoulder & Rotator Cuff",
+            "hi": "कंधे का पिछला जोड़"
+          },
+          "hint": {
+            "en": "Pain reaching behind back or sleeping on side",
+            "hi": "हाथ पीछे ले जाने या करवट सोने में दर्द"
+          },
+          "view": "back",
+          "bodyPin": [
+            0.37,
+            0.235
+          ],
+          "regionPin": [
+            0.34,
+            0.24
+          ],
+          "startNodeId": "arm_shoulder_q1",
+          "symptomImage": "assets/images/symptoms/sym_stiff.webp"
         }
       ]
     },
@@ -868,6 +1154,72 @@
           ],
           "startNodeId": "hand_fingers_q1",
           "symptomImage": "assets/images/symptoms/sym_swelling.webp"
+        },
+        {
+          "id": "palm_tunnel",
+          "name": {
+            "en": "Palm & Carpal Tunnel",
+            "hi": "हथेली और कलाई की नस"
+          },
+          "hint": {
+            "en": "Night tingling in thumb/index/middle fingers, grip weakness",
+            "hi": "रात में झुनझुनी, सुन्नपन या पकड़ कमजोर होना"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.275,
+            0.495
+          ],
+          "regionPin": [
+            0.5,
+            0.52
+          ],
+          "startNodeId": "hand_wrist_q1",
+          "symptomImage": "assets/images/symptoms/sym_throbbing.webp"
+        },
+        {
+          "id": "thumb_base",
+          "name": {
+            "en": "Thumb & Thumb-Side Wrist",
+            "hi": "अंगूठा और अंगूठे की तरफ कलाई"
+          },
+          "hint": {
+            "en": "Pinching/scrolling pain, tendon catch on thumb side",
+            "hi": "फोन चलाने या पकड़ने पर अंगूठे के पास दर्द"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.255,
+            0.485
+          ],
+          "regionPin": [
+            0.32,
+            0.48
+          ],
+          "startNodeId": "hand_wrist_q1",
+          "symptomImage": "assets/images/symptoms/sym_sharp.webp"
+        },
+        {
+          "id": "nails_cuticles",
+          "name": {
+            "en": "Fingertips & Nail Folds",
+            "hi": "उंगलियों के सिरे और नाखून"
+          },
+          "hint": {
+            "en": "Red swollen nail edge, throbbing fingertip, hangnail infection",
+            "hi": "नाखून के किनारे लाल सूजन या टीस मारता दर्द"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.26,
+            0.535
+          ],
+          "regionPin": [
+            0.58,
+            0.22
+          ],
+          "startNodeId": "hand_fingers_q1",
+          "symptomImage": "assets/images/symptoms/sym_swelling.webp"
         }
       ]
     },
@@ -959,6 +1311,50 @@
           ],
           "startNodeId": "hip_groin_q1",
           "symptomImage": "assets/images/symptoms/sym_swelling.webp"
+        },
+        {
+          "id": "outer_hip",
+          "name": {
+            "en": "Outer Hip Bone",
+            "hi": "कूल्हे का बाहरी हिस्सा"
+          },
+          "hint": {
+            "en": "Ache lying on that side, climbing stairs or long walks",
+            "hi": "करवट लेटने, सीढ़ी चढ़ने या चलने पर दर्द"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.405,
+            0.485
+          ],
+          "regionPin": [
+            0.32,
+            0.46
+          ],
+          "startNodeId": "hip_joint_q1",
+          "symptomImage": "assets/images/symptoms/sym_dull_ache.webp"
+        },
+        {
+          "id": "buttock_glute",
+          "name": {
+            "en": "Buttock & Sciatic Path",
+            "hi": "नितंब और साइटिका नस"
+          },
+          "hint": {
+            "en": "Deep glute ache or tingling shooting down back of leg",
+            "hi": "नितंब में गहरा दर्द या पैर के पीछे झुनझुनी"
+          },
+          "view": "back",
+          "bodyPin": [
+            0.445,
+            0.505
+          ],
+          "regionPin": [
+            0.64,
+            0.58
+          ],
+          "startNodeId": "back_lower_rf",
+          "symptomImage": "assets/images/symptoms/sym_sharp.webp"
         }
       ]
     },
@@ -1072,6 +1468,50 @@
           ],
           "startNodeId": "leg_calf_rf",
           "symptomImage": "assets/images/symptoms/sym_emergency.webp"
+        },
+        {
+          "id": "shin_front",
+          "name": {
+            "en": "Front Shin (Tibia)",
+            "hi": "पिंडली की अगली हड्डी (शिन)"
+          },
+          "hint": {
+            "en": "Soreness along inner/front shin bone after running or walking",
+            "hi": "दौड़ने या तेज चलने के बाद अगली हड्डी में दर्द"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.445,
+            0.78
+          ],
+          "regionPin": [
+            0.48,
+            0.74
+          ],
+          "startNodeId": "leg_calf_rf",
+          "symptomImage": "assets/images/symptoms/sym_sharp.webp"
+        },
+        {
+          "id": "back_thigh",
+          "name": {
+            "en": "Hamstring (Back of Thigh)",
+            "hi": "जांघ का पिछला हिस्सा (हैमस्ट्रिंग)"
+          },
+          "hint": {
+            "en": "Tightness or pull when bending forward or sprinting",
+            "hi": "झुकने या दौड़ने पर जांघ के पीछे खिंचाव"
+          },
+          "view": "back",
+          "bodyPin": [
+            0.445,
+            0.61
+          ],
+          "regionPin": [
+            0.54,
+            0.34
+          ],
+          "startNodeId": "leg_thigh_q1",
+          "symptomImage": "assets/images/symptoms/sym_stiff.webp"
         }
       ]
     },
@@ -1185,6 +1625,50 @@
           ],
           "startNodeId": "foot_toes_q1",
           "symptomImage": "assets/images/symptoms/sym_rash.webp"
+        },
+        {
+          "id": "arch_sole",
+          "name": {
+            "en": "Foot Arch & Sole",
+            "hi": "पैर का तलवा और आर्च"
+          },
+          "hint": {
+            "en": "First-step morning heel/sole stab, arch fatigue standing",
+            "hi": "सुबह पहले कदम पर चुभन या खड़े रहने से थकान"
+          },
+          "view": "front",
+          "bodyPin": [
+            0.445,
+            0.94
+          ],
+          "regionPin": [
+            0.52,
+            0.66
+          ],
+          "startNodeId": "foot_heel_q1",
+          "symptomImage": "assets/images/symptoms/sym_sharp.webp"
+        },
+        {
+          "id": "achilles_back",
+          "name": {
+            "en": "Back of Heel (Achilles)",
+            "hi": "एड़ी का पिछला हिस्सा (एचिलीज)"
+          },
+          "hint": {
+            "en": "Stiff cord above heel when pushing off or walking uphill",
+            "hi": "एड़ी के ऊपर नस में जकड़न और चलने पर दर्द"
+          },
+          "view": "back",
+          "bodyPin": [
+            0.445,
+            0.915
+          ],
+          "regionPin": [
+            0.32,
+            0.56
+          ],
+          "startNodeId": "foot_ankle_q1",
+          "symptomImage": "assets/images/symptoms/sym_stiff.webp"
         }
       ]
     },
@@ -1275,6 +1759,50 @@
           ],
           "startNodeId": "wb_skin_rf",
           "symptomImage": "assets/images/symptoms/sym_rash.webp"
+        },
+        {
+          "id": "dizziness_hydration",
+          "name": {
+            "en": "Dizziness, Heat & Hydration",
+            "hi": "चक्कर, गर्मी और पानी की कमी"
+          },
+          "hint": {
+            "en": "Lightheaded on standing, heat exhaustion, dry mouth",
+            "hi": "खड़े होने पर चक्कर, कमजोरी या निर्जलीकरण"
+          },
+          "view": "whole",
+          "bodyPin": [
+            0.5,
+            0.25
+          ],
+          "regionPin": [
+            0.38,
+            0.35
+          ],
+          "startNodeId": "wb_fatigue_q1",
+          "symptomImage": "assets/images/symptoms/sym_dizzy.webp"
+        },
+        {
+          "id": "body_aches",
+          "name": {
+            "en": "Body-Wide Muscle & Joint Aches",
+            "hi": "पूरे शरीर और जोड़ों में दर्द"
+          },
+          "hint": {
+            "en": "Chills, viral body ache, heavy limbs or post-fever weakness",
+            "hi": "ठंड लगना, बदन टूटना या बुखार संग जोड़ों में दर्द"
+          },
+          "view": "whole",
+          "bodyPin": [
+            0.5,
+            0.45
+          ],
+          "regionPin": [
+            0.62,
+            0.55
+          ],
+          "startNodeId": "wb_fever_rf",
+          "symptomImage": "assets/images/symptoms/sym_fever.webp"
         }
       ]
     }
@@ -1599,7 +2127,7 @@
             "en": "Triggered when turning head or rolling in bed",
             "hi": "करवट लेने या सिर घुमाने पर"
           },
-          "conditionId": "cond_vertigo_bppv"
+          "nextNodeId": "head_ears_q1_f2"
         },
         {
           "id": "ear_block",
@@ -1613,7 +2141,7 @@
             "en": "Plugged sensation, no fever",
             "hi": "भरापन, बुखार नहीं"
           },
-          "conditionId": "cond_earwax_buildup"
+          "nextNodeId": "head_ears_q1_f3"
         }
       ]
     },
@@ -1677,7 +2205,7 @@
             "en": "Thick mucus or blocked sinuses",
             "hi": "गाढ़ा बलगम और बंद नाक"
           },
-          "conditionId": "cond_sinusitis"
+          "nextNodeId": "head_sinus_q1_f1"
         },
         {
           "id": "sin_allergy",
@@ -1691,7 +2219,7 @@
             "en": "No fever, triggered by dust/season",
             "hi": "बुखार नहीं, धूल या मौसम से बढ़ना"
           },
-          "conditionId": "cond_allergic_rhinitis"
+          "nextNodeId": "head_sinus_q1_f2"
         },
         {
           "id": "sin_cold",
@@ -1705,7 +2233,7 @@
             "en": "Started within the last 1–3 days",
             "hi": "पिछले 1–3 दिनों से शुरुआत"
           },
-          "conditionId": "cond_common_cold"
+          "nextNodeId": "head_sinus_q1_f3"
         }
       ]
     },
@@ -1744,7 +2272,7 @@
             "en": "Clicking or stiffness opening mouth",
             "hi": "कट की आवाज या अकड़न"
           },
-          "conditionId": "cond_tmj_disorder"
+          "nextNodeId": "head_jaw_q1_f2"
         },
         {
           "id": "jaw_ulcer",
@@ -1758,7 +2286,7 @@
             "en": "Hurts with spicy or sour foods",
             "hi": "तीखे-खट्टे खाने पर जलन"
           },
-          "conditionId": "cond_mouth_ulcer"
+          "nextNodeId": "head_jaw_q1_f3"
         }
       ]
     },
@@ -1822,7 +2350,7 @@
             "en": "Worse with neck movement",
             "hi": "गर्दन हिलाने पर खिंचाव"
           },
-          "conditionId": "cond_cervicogenic_headache"
+          "nextNodeId": "head_back_q1_f1"
         },
         {
           "id": "bh_zap",
@@ -1836,7 +2364,7 @@
             "en": "Tender even when brushing hair",
             "hi": "बाल छूने पर भी संवेदनशीलता"
           },
-          "conditionId": "cond_occipital_neuralgia"
+          "nextNodeId": "head_back_q1_f2"
         },
         {
           "id": "bh_itch",
@@ -1850,7 +2378,7 @@
             "en": "Surface skin flaking",
             "hi": "त्वचा की ऊपरी समस्या"
           },
-          "conditionId": "cond_dandruff_dermatitis"
+          "nextNodeId": "head_back_q1_f3"
         }
       ]
     },
@@ -2053,7 +2581,7 @@
             "en": "Appeared over the last few days",
             "hi": "पिछले कुछ दिनों में उभरी"
           },
-          "conditionId": "cond_swollen_lymph_nodes"
+          "nextNodeId": "neck_side_q1_f1"
         },
         {
           "id": "ns_thy",
@@ -2067,7 +2595,7 @@
             "en": "May pair with fatigue or weight shifts",
             "hi": "थकान या वजन में बदलाव के साथ"
           },
-          "conditionId": "cond_thyroid_evaluation"
+          "nextNodeId": "neck_side_q1_f2"
         }
       ]
     },
@@ -2284,7 +2812,7 @@
             "en": "No skin rash",
             "hi": "त्वचा पर दाने नहीं"
           },
-          "conditionId": "cond_costochondritis"
+          "nextNodeId": "chest_wall_q1_f1"
         },
         {
           "id": "cw_pull",
@@ -2298,7 +2826,7 @@
             "en": "Worse moving arms or torso",
             "hi": "बांह या शरीर हिलाने पर"
           },
-          "conditionId": "cond_chest_muscle_strain"
+          "nextNodeId": "chest_wall_q1_f2"
         },
         {
           "id": "cw_rash",
@@ -2312,7 +2840,7 @@
             "en": "Skin hypersensitive to clothing",
             "hi": "कपड़ा छूने पर भी जलन"
           },
-          "conditionId": "cond_shingles"
+          "nextNodeId": "chest_wall_q1_f3"
         }
       ]
     },
@@ -2419,7 +2947,7 @@
             "en": "Intermittent intense colic",
             "hi": "लहरों जैसा तेज दर्द"
           },
-          "conditionId": "cond_gallstones"
+          "nextNodeId": "abd_urq_q1_f1"
         },
         {
           "id": "urq_hep",
@@ -2433,7 +2961,7 @@
             "en": "Possible jaundice / liver inflammation",
             "hi": "संभावित पीलिया / लिवर सूजन"
           },
-          "conditionId": "cond_hepatitis_eval"
+          "nextNodeId": "abd_urq_q1_f2"
         },
         {
           "id": "urq_gas",
@@ -2447,7 +2975,7 @@
             "en": "No fever or yellow eyes",
             "hi": "बुखार या पीलापन नहीं"
           },
-          "conditionId": "cond_indigestion_dyspepsia"
+          "nextNodeId": "abd_urq_q1_f3"
         }
       ]
     },
@@ -2554,7 +3082,7 @@
             "en": "Often after outside food or virus",
             "hi": "बाहर के खाने या संक्रमण के बाद"
           },
-          "conditionId": "cond_gastroenteritis"
+          "nextNodeId": "abd_lower_q1_f1"
         },
         {
           "id": "al_const",
@@ -2568,7 +3096,7 @@
             "en": "Straining in washroom",
             "hi": "कब्ज के लक्षण"
           },
-          "conditionId": "cond_constipation"
+          "nextNodeId": "abd_lower_q1_f2"
         },
         {
           "id": "al_gas",
@@ -2582,7 +3110,7 @@
             "en": "Brief shifting cramps",
             "hi": "अस्थायी गैस दर्द"
           },
-          "conditionId": "cond_gas_bloating"
+          "nextNodeId": "abd_lower_q1_f3"
         },
         {
           "id": "al_ibs",
@@ -2596,7 +3124,7 @@
             "en": "Alternating loose & hard stools",
             "hi": "कभी दस्त, कभी कब्ज"
           },
-          "conditionId": "cond_ibs"
+          "nextNodeId": "abd_lower_q1_f4"
         }
       ]
     },
@@ -2717,7 +3245,7 @@
             "en": "Feels better with warmth & stretching",
             "hi": "सिकाई व स्ट्रेच से आराम"
           },
-          "conditionId": "cond_upper_back_posture"
+          "nextNodeId": "back_upper_q1_f1"
         },
         {
           "id": "bu_pull",
@@ -2731,7 +3259,7 @@
             "en": "Specific tender muscle spot",
             "hi": "छूने पर दर्द"
           },
-          "conditionId": "cond_thoracic_strain"
+          "nextNodeId": "back_upper_q1_f2"
         }
       ]
     },
@@ -2838,7 +3366,7 @@
             "en": "May have nausea or pinkish urine",
             "hi": "मतली या हल्का लाल पेशाब"
           },
-          "conditionId": "cond_kidney_stone"
+          "nextNodeId": "back_flank_q1_f1"
         },
         {
           "id": "bf_inf",
@@ -2852,7 +3380,7 @@
             "en": "Needs same-day medical check",
             "hi": "आज ही डॉक्टर जांच जरूरी"
           },
-          "conditionId": "cond_kidney_infection_urgent"
+          "nextNodeId": "back_flank_q1_f2"
         },
         {
           "id": "bf_musc",
@@ -2866,7 +3394,7 @@
             "en": "Likely side muscle pull",
             "hi": "संभावित मांसपेशी खिंचाव"
           },
-          "conditionId": "cond_lumbar_strain"
+          "nextNodeId": "back_flank_q1_f3"
         }
       ]
     },
@@ -2891,7 +3419,7 @@
             "en": "Hard to move arm after injury",
             "hi": "चोट के बाद हाथ हिलाने में दिक्कत"
           },
-          "conditionId": "cond_shoulder_injury"
+          "nextNodeId": "arm_shoulder_q1_f1"
         },
         {
           "id": "as_cuff",
@@ -2905,7 +3433,7 @@
             "en": "Movement possible but painful at mid-lift",
             "hi": "ऊपर उठाते समय चुभन"
           },
-          "conditionId": "cond_rotator_cuff"
+          "nextNodeId": "arm_shoulder_q1_f2"
         },
         {
           "id": "as_frozen",
@@ -2919,7 +3447,7 @@
             "en": "Stiff in every direction",
             "hi": "हर दिशा में जकड़न"
           },
-          "conditionId": "cond_frozen_shoulder"
+          "nextNodeId": "arm_shoulder_q1_f3"
         }
       ]
     },
@@ -2944,7 +3472,7 @@
             "en": "Outer forearm tenderness",
             "hi": "बाहरी हिस्से में टीस"
           },
-          "conditionId": "cond_tennis_elbow"
+          "nextNodeId": "arm_elbow_q1_f1"
         },
         {
           "id": "ae_in",
@@ -2958,7 +3486,7 @@
             "en": "Inner side ache",
             "hi": "अंदरूनी किनारे में दर्द"
           },
-          "conditionId": "cond_golfers_elbow"
+          "nextNodeId": "arm_elbow_q1_f2"
         },
         {
           "id": "ae_sw",
@@ -2972,7 +3500,7 @@
             "en": "After leaning on hard surface",
             "hi": "सख्त सतह पर टिकाने के बाद"
           },
-          "conditionId": "cond_elbow_bursitis"
+          "nextNodeId": "arm_elbow_q1_f3"
         }
       ]
     },
@@ -2997,7 +3525,7 @@
             "en": "No tingling in fingers",
             "hi": "उंगलियों में झुनझुनी नहीं"
           },
-          "conditionId": "cond_arm_muscle_strain"
+          "nextNodeId": "arm_forearm_q1_f1"
         },
         {
           "id": "af_nerve",
@@ -3011,7 +3539,7 @@
             "en": "Reaches hand or fingers",
             "hi": "हाथ या उंगलियों तक"
           },
-          "conditionId": "cond_cervical_radiculopathy"
+          "nextNodeId": "arm_forearm_q1_f2"
         }
       ]
     },
@@ -3036,7 +3564,7 @@
             "en": "Shake hand to relieve numbness",
             "hi": "हाथ झटकने पर आराम"
           },
-          "conditionId": "cond_carpal_tunnel"
+          "nextNodeId": "hand_wrist_q1_f1"
         },
         {
           "id": "hw_dq",
@@ -3050,7 +3578,7 @@
             "en": "Thumb-base tendon tenderness",
             "hi": "अंगूठे के आधार में खिंचाव"
           },
-          "conditionId": "cond_de_quervain"
+          "nextNodeId": "hand_wrist_q1_f2"
         },
         {
           "id": "hw_spr",
@@ -3064,7 +3592,7 @@
             "en": "Recent impact or twist",
             "hi": "हाल ही में चोट या मोच"
           },
-          "conditionId": "cond_wrist_sprain"
+          "nextNodeId": "hand_wrist_q1_f3"
         }
       ]
     },
@@ -3089,7 +3617,7 @@
             "en": "Multiple joints involved",
             "hi": "एक से अधिक जोड़ों में"
           },
-          "conditionId": "cond_hand_arthritis"
+          "nextNodeId": "hand_fingers_q1_f1"
         },
         {
           "id": "hf_trig",
@@ -3103,7 +3631,7 @@
             "en": "Small tender bump at palm base",
             "hi": "हथेली की जड़ में हल्की गांठ"
           },
-          "conditionId": "cond_trigger_finger"
+          "nextNodeId": "hand_fingers_q1_f2"
         },
         {
           "id": "hf_nail",
@@ -3117,7 +3645,7 @@
             "en": "Possible nail-fold infection",
             "hi": "नाखून किनारे संक्रमण"
           },
-          "conditionId": "cond_paronychia"
+          "nextNodeId": "hand_fingers_q1_f3"
         }
       ]
     },
@@ -3142,7 +3670,7 @@
             "en": "Tender on outside of hip",
             "hi": "बाहरी हिस्से पर छूने में दर्द"
           },
-          "conditionId": "cond_hip_bursitis"
+          "nextNodeId": "hip_joint_q1_f1"
         },
         {
           "id": "hj_oa",
@@ -3156,7 +3684,7 @@
             "en": "Gradual morning stiffness",
             "hi": "धीरे-धीरे बढ़ती जकड़न"
           },
-          "conditionId": "cond_hip_osteoarthritis"
+          "nextNodeId": "hip_joint_q1_f2"
         }
       ]
     },
@@ -3181,7 +3709,7 @@
             "en": "Flattens when lying down",
             "hi": "लेटने पर दब जाता है"
           },
-          "conditionId": "cond_inguinal_hernia"
+          "nextNodeId": "hip_groin_q1_f1"
         },
         {
           "id": "hg_str",
@@ -3195,7 +3723,7 @@
             "en": "No visible bulge",
             "hi": "कोई उभार नहीं"
           },
-          "conditionId": "cond_groin_strain"
+          "nextNodeId": "hip_groin_q1_f2"
         }
       ]
     },
@@ -3220,7 +3748,7 @@
             "en": "Unstable or catching feeling",
             "hi": "चलने में अस्थिरता"
           },
-          "conditionId": "cond_meniscus_ligament_injury"
+          "nextNodeId": "leg_knee_q1_f1"
         },
         {
           "id": "lk_run",
@@ -3234,7 +3762,7 @@
             "en": "Common runner's knee pattern",
             "hi": "कटोरी के पीछे हल्का दर्द"
           },
-          "conditionId": "cond_runners_knee"
+          "nextNodeId": "leg_knee_q1_f2"
         },
         {
           "id": "lk_oa",
@@ -3248,7 +3776,7 @@
             "en": "Slowly developed over months",
             "hi": "समय के साथ बढ़ा दर्द"
           },
-          "conditionId": "cond_knee_osteoarthritis"
+          "nextNodeId": "leg_knee_q1_f3"
         }
       ]
     },
@@ -3273,7 +3801,7 @@
             "en": "Hurts stretching leg straight",
             "hi": "पैर सीधा करने पर खिंचाव"
           },
-          "conditionId": "cond_thigh_muscle_strain"
+          "nextNodeId": "leg_thigh_q1_f1"
         },
         {
           "id": "lt_nerve",
@@ -3287,7 +3815,7 @@
             "en": "Worse standing long or tight belts",
             "hi": "टाइट बेल्ट या ज्यादा खड़े रहने पर"
           },
-          "conditionId": "cond_meralgia_paresthetica"
+          "nextNodeId": "leg_thigh_q1_f2"
         }
       ]
     },
@@ -3394,7 +3922,7 @@
             "en": "Hurts to put weight on foot",
             "hi": "पैर रखने में दर्द"
           },
-          "conditionId": "cond_ankle_sprain"
+          "nextNodeId": "foot_ankle_q1_f1"
         },
         {
           "id": "fa_ach",
@@ -3408,7 +3936,7 @@
             "en": "No recent twist injury",
             "hi": "हाल में मोच नहीं आई"
           },
-          "conditionId": "cond_achilles_tendinitis"
+          "nextNodeId": "foot_ankle_q1_f2"
         }
       ]
     },
@@ -3433,7 +3961,7 @@
             "en": "Eases slightly after walking a bit",
             "hi": "थोड़ा चलने पर हल्का पड़ना"
           },
-          "conditionId": "cond_plantar_fasciitis"
+          "nextNodeId": "foot_heel_q1_f1"
         },
         {
           "id": "fh_flat",
@@ -3447,7 +3975,7 @@
             "en": "Both feet feel fatigued",
             "hi": "दोनों पैरों में भारीपन"
           },
-          "conditionId": "cond_flat_foot_strain"
+          "nextNodeId": "foot_heel_q1_f2"
         }
       ]
     },
@@ -3472,7 +4000,7 @@
             "en": "Even light touch hurts severely",
             "hi": "चादर छूने से भी तेज दर्द"
           },
-          "conditionId": "cond_gout"
+          "nextNodeId": "foot_toes_q1_f1"
         },
         {
           "id": "ft_fung",
@@ -3486,7 +4014,7 @@
             "en": "Worse with sweat or damp shoes",
             "hi": "पसीने या नमी से बढ़ना"
           },
-          "conditionId": "cond_athletes_foot"
+          "nextNodeId": "foot_toes_q1_f2"
         },
         {
           "id": "ft_nail",
@@ -3500,7 +4028,7 @@
             "en": "Hurts wearing closed shoes",
             "hi": "बंद जूते में तेज दर्द"
           },
-          "conditionId": "cond_ingrown_toenail"
+          "nextNodeId": "foot_toes_q1_f3"
         }
       ]
     },
@@ -3621,7 +4149,7 @@
             "en": "Improves sitting and drinking fluids",
             "hi": "बैठने व पानी से राहत"
           },
-          "conditionId": "cond_dehydration_fatigue"
+          "nextNodeId": "wb_fatigue_q1_f1"
         },
         {
           "id": "wfa_anem",
@@ -3635,7 +4163,7 @@
             "en": "Consider blood check (Hb/B12/Vit D)",
             "hi": "हीमोग्लोबिन/विटामिन जांच की सलाह"
           },
-          "conditionId": "cond_anemia_deficiency_eval"
+          "nextNodeId": "wb_fatigue_q1_f2"
         },
         {
           "id": "wfa_str",
@@ -3649,7 +4177,7 @@
             "en": "Linked to rest and stress",
             "hi": "नींद और तनाव से जुड़ा"
           },
-          "conditionId": "cond_stress_burnout"
+          "nextNodeId": "wb_fatigue_q1_f3"
         }
       ]
     },
@@ -3746,6 +4274,3426 @@
             "hi": "पसीने वाली जगहों पर"
           },
           "conditionId": "cond_fungal_ringworm"
+        }
+      ]
+    },
+    {
+      "id": "abd_lower_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "abd_lower_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Watery loose motions and stomach cramps",
+            "hi": "मुख्य रूप से यह है: पतले दस्त और पेट में मरोड़"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Watery loose stools, belly cramps, nausea, or vomiting starting suddenly — often within ho",
+            "hi": "अचानक पतले दस्त, पेट में मरोड़, जी मिचलाना या उल्टी होना — अक्सर बाहर के भोजन या वायरल संक"
+          },
+          "conditionId": "cond_gastroenteritis"
+        },
+        {
+          "id": "abd_lower_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Recurring cramps relieved after bowel movement",
+            "hi": "इसके अधिक करीब: मल त्याग के बाद आराम मिलने वाला बार-बार मरोड़"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Recurring lower belly cramps and bloating over weeks or months that shift with stress or s",
+            "hi": "हफ्तों या महीनों से बार-बार पेट में मरोड़, गैस और दस्त या कब्ज का बदलता पैटर्न, जो तनाव या"
+          },
+          "conditionId": "cond_ibs"
+        },
+        {
+          "id": "abd_lower_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Blood in stool, high fever, unable to keep fluids down for 12 hours, or very dry mouth/no urine",
+            "hi": "चेतावनी संकेत भी मौजूद है: मल में खून, तेज बुखार, पानी भी न रुके या पेशाब बहुत कम हो तो तुरंत डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_gastroenteritis"
+        }
+      ]
+    },
+    {
+      "id": "abd_lower_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "abd_lower_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Fewer than 3 bowel movements per week or straining",
+            "hi": "मुख्य रूप से यह है: सख्त मल या पेट साफ होने में कठिनाई"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull lower abdominal heaviness or cramps with infrequent, hard, or difficult bowel movemen",
+            "hi": "निचले पेट में भारीपन या हल्का दर्द, और मल सख्त होना या नियमित पेट साफ न होना।"
+          },
+          "conditionId": "cond_constipation"
+        },
+        {
+          "id": "abd_lower_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Shifting crampy fullness without fever",
+            "hi": "इसके अधिक करीब: बिना बुखार पेट में घूमता मरोड़"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Shifting crampy twinges or tight fullness across the belly that improves noticeably after ",
+            "hi": "बिना बुखार के पेट में घूमता हुआ मरोड़ या कसाव, जो गैस या मल त्याग के बाद हल्का हो जाता है।"
+          },
+          "conditionId": "cond_gas_bloating"
+        },
+        {
+          "id": "abd_lower_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Severe abdominal pain, vomiting, inability to pass gas, or blood in stool",
+            "hi": "चेतावनी संकेत भी मौजूद है: तेज पेट दर्द, उल्टी, गैस भी न निकलना या मल में खून आए"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_constipation"
+        }
+      ]
+    },
+    {
+      "id": "abd_lower_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "abd_lower_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Shifting crampy fullness without fever",
+            "hi": "मुख्य रूप से यह है: बिना बुखार पेट में घूमता मरोड़"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Shifting crampy twinges or tight fullness across the belly that improves noticeably after ",
+            "hi": "बिना बुखार के पेट में घूमता हुआ मरोड़ या कसाव, जो गैस या मल त्याग के बाद हल्का हो जाता है।"
+          },
+          "conditionId": "cond_gas_bloating"
+        },
+        {
+          "id": "abd_lower_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Fewer than 3 bowel movements per week or straining",
+            "hi": "इसके अधिक करीब: सख्त मल या पेट साफ होने में कठिनाई"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull lower abdominal heaviness or cramps with infrequent, hard, or difficult bowel movemen",
+            "hi": "निचले पेट में भारीपन या हल्का दर्द, और मल सख्त होना या नियमित पेट साफ न होना।"
+          },
+          "conditionId": "cond_constipation"
+        },
+        {
+          "id": "abd_lower_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain locks into one sharp spot (especially lower right) or fever/vomiting starts",
+            "hi": "चेतावनी संकेत भी मौजूद है: दर्द एक जगह (विशेषकर निचले दाएं भाग में) तेज हो या बुखार-उल्टी आए"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_gas_bloating"
+        }
+      ]
+    },
+    {
+      "id": "abd_lower_q1_f4",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "abd_lower_q1_f4_primary",
+          "label": {
+            "en": "Matches closely: Recurring cramps relieved after bowel movement",
+            "hi": "मुख्य रूप से यह है: मल त्याग के बाद आराम मिलने वाला बार-बार मरोड़"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Recurring lower belly cramps and bloating over weeks or months that shift with stress or s",
+            "hi": "हफ्तों या महीनों से बार-बार पेट में मरोड़, गैस और दस्त या कब्ज का बदलता पैटर्न, जो तनाव या"
+          },
+          "conditionId": "cond_ibs"
+        },
+        {
+          "id": "abd_lower_q1_f4_alt",
+          "label": {
+            "en": "Closer to: Fewer than 3 bowel movements per week or straining",
+            "hi": "इसके अधिक करीब: सख्त मल या पेट साफ होने में कठिनाई"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull lower abdominal heaviness or cramps with infrequent, hard, or difficult bowel movemen",
+            "hi": "निचले पेट में भारीपन या हल्का दर्द, और मल सख्त होना या नियमित पेट साफ न होना।"
+          },
+          "conditionId": "cond_constipation"
+        },
+        {
+          "id": "abd_lower_q1_f4_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Unexplained weight loss, rectal bleeding, waking up at night with pain, or fever",
+            "hi": "चेतावनी संकेत भी मौजूद है: वजन घटना, खून आना, रात में दर्द से नींद खुलना या बुखार होने पर तुरंत जांच कराएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_ibs"
+        }
+      ]
+    },
+    {
+      "id": "abd_urq_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "abd_urq_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Upper-right pain after oily or rich food",
+            "hi": "मुख्य रूप से यह है: तेलीय खाने के बाद ऊपरी दाएं पेट में दर्द"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Steady, sharp gripping pain under the right ribs that often builds up 30–60 minutes after ",
+            "hi": "भारी या तले-भुने भोजन के 30–60 मिनट बाद दाईं पसली के नीचे तेज जकड़ता दर्द, जो कभी दाएं कंध"
+          },
+          "conditionId": "cond_gallstones"
+        },
+        {
+          "id": "abd_urq_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Yellowish eyes or dark tea-colored urine",
+            "hi": "इसके अधिक करीब: आंखों में पीलापन या गाढ़ा पीला पेशाब"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Upper-right abdominal dull pain paired with yellowing of eyes/skin, dark tea-colored urine",
+            "hi": "ऊपरी दाएं पेट में दर्द के साथ आंखों का पीला पड़ना, गाढ़ा पीला पेशाब, भूख न लगना और अत्यधिक"
+          },
+          "conditionId": "cond_hepatitis_eval"
+        },
+        {
+          "id": "abd_urq_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain lasts >4 hours, high fever/chills start, or eyes/skin turn yellow (Go to ER)",
+            "hi": "चेतावनी संकेत भी मौजूद है: 4 घंटे से ज्यादा दर्द, तेज बुखार या आंखें पीली पड़ें तो तुरंत इमरजेंसी जाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_gallstones"
+        }
+      ]
+    },
+    {
+      "id": "abd_urq_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "abd_urq_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Yellowish eyes or dark tea-colored urine",
+            "hi": "मुख्य रूप से यह है: आंखों में पीलापन या गाढ़ा पीला पेशाब"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Upper-right abdominal dull pain paired with yellowing of eyes/skin, dark tea-colored urine",
+            "hi": "ऊपरी दाएं पेट में दर्द के साथ आंखों का पीला पड़ना, गाढ़ा पीला पेशाब, भूख न लगना और अत्यधिक"
+          },
+          "conditionId": "cond_hepatitis_eval"
+        },
+        {
+          "id": "abd_urq_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Upper-right pain after oily or rich food",
+            "hi": "इसके अधिक करीब: तेलीय खाने के बाद ऊपरी दाएं पेट में दर्द"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Steady, sharp gripping pain under the right ribs that often builds up 30–60 minutes after ",
+            "hi": "भारी या तले-भुने भोजन के 30–60 मिनट बाद दाईं पसली के नीचे तेज जकड़ता दर्द, जो कभी दाएं कंध"
+          },
+          "conditionId": "cond_gallstones"
+        },
+        {
+          "id": "abd_urq_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Confusion, extreme drowsiness, persistent vomiting, or bleeding (Go to ER immediately)",
+            "hi": "चेतावनी संकेत भी मौजूद है: भ्रम, अत्यधिक नींद, लगातार उल्टी या खून आने पर तुरंत इमरजेंसी जाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_hepatitis_eval"
+        }
+      ]
+    },
+    {
+      "id": "abd_urq_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "abd_urq_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Bloated heavy feeling after meals",
+            "hi": "मुख्य रूप से यह है: खाने के बाद पेट फूला व भारी लगना"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Uncomfortable fullness, heaviness, burping, and mild upper abdominal discomfort right afte",
+            "hi": "खाने के बाद पेट भारी लगना, गैस बनना, डकारें आना और हल्की बेचैनी।"
+          },
+          "conditionId": "cond_indigestion_dyspepsia"
+        },
+        {
+          "id": "abd_urq_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Upper stomach burning or gnawing ache",
+            "hi": "इसके अधिक करीब: ऊपरी पेट में जलन या कुतरने जैसा दर्द"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Burning or gnawing pain in the upper center of the stomach, often worse on an empty stomac",
+            "hi": "ऊपरी पेट के बीच में जलन या चुभता दर्द, जो खाली पेट, मसालेदार खाने या दर्द की गोलियों के बा"
+          },
+          "conditionId": "cond_gastritis_acidity"
+        },
+        {
+          "id": "abd_urq_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain becomes sharp/severe, fever appears, or persistent vomiting starts",
+            "hi": "चेतावनी संकेत भी मौजूद है: दर्द तेज हो, बुखार आए या लगातार उल्टी हो"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_indigestion_dyspepsia"
+        }
+      ]
+    },
+    {
+      "id": "arm_elbow_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "arm_elbow_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Tender outer elbow bone",
+            "hi": "मुख्य रूप से यह है: कोहनी के बाहरी उभार पर दर्द"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Aching or sharp pain on the OUTER bony bump of the elbow when gripping a cup, turning a do",
+            "hi": "कप पकड़ने, दरवाजे का हैंडल घुमाने या सामान उठाने पर कोहनी के बाहरी हिस्से में तेज दर्द।"
+          },
+          "conditionId": "cond_tennis_elbow"
+        },
+        {
+          "id": "arm_elbow_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Tenderness on inner elbow bump",
+            "hi": "इसके अधिक करीब: कोहनी के अंदरूनी किनारे पर दर्द"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sore aching on the INNER side of the elbow that radiates slightly down the inner forearm w",
+            "hi": "कलाई मोड़ने या भारी बैग उठाने पर कोहनी के अंदरूनी हिस्से में दर्द और खिंचाव।"
+          },
+          "conditionId": "cond_golfers_elbow"
+        },
+        {
+          "id": "arm_elbow_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain persists past 3–4 weeks or elbow cannot straighten fully",
+            "hi": "चेतावनी संकेत भी मौजूद है: 3–4 हफ्ते में आराम न मिले या कोहनी सीधी न हो"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_tennis_elbow"
+        }
+      ]
+    },
+    {
+      "id": "arm_elbow_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "arm_elbow_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Tenderness on inner elbow bump",
+            "hi": "मुख्य रूप से यह है: कोहनी के अंदरूनी किनारे पर दर्द"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sore aching on the INNER side of the elbow that radiates slightly down the inner forearm w",
+            "hi": "कलाई मोड़ने या भारी बैग उठाने पर कोहनी के अंदरूनी हिस्से में दर्द और खिंचाव।"
+          },
+          "conditionId": "cond_golfers_elbow"
+        },
+        {
+          "id": "arm_elbow_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Tender outer elbow bone",
+            "hi": "इसके अधिक करीब: कोहनी के बाहरी उभार पर दर्द"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Aching or sharp pain on the OUTER bony bump of the elbow when gripping a cup, turning a do",
+            "hi": "कप पकड़ने, दरवाजे का हैंडल घुमाने या सामान उठाने पर कोहनी के बाहरी हिस्से में तेज दर्द।"
+          },
+          "conditionId": "cond_tennis_elbow"
+        },
+        {
+          "id": "arm_elbow_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Numbness in ring/little fingers or persistent pain over 3 weeks",
+            "hi": "चेतावनी संकेत भी मौजूद है: छोटी उंगली में झुनझुनी हो या 3 हफ्ते में आराम न मिले"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_golfers_elbow"
+        }
+      ]
+    },
+    {
+      "id": "arm_elbow_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "arm_elbow_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Soft golf-ball-like puffiness at elbow tip",
+            "hi": "मुख्य रूप से यह है: कोहनी की नोक पर मुलायम सूजन"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A soft, puffy fluid-filled swelling right over the bony back tip of the elbow, often after",
+            "hi": "कोहनी के पिछले हिस्से पर मुलायम, पानी भरी थैली जैसी सूजन — अक्सर सख्त मेज पर टिकाने या चोट"
+          },
+          "conditionId": "cond_elbow_bursitis"
+        },
+        {
+          "id": "arm_elbow_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Tender outer elbow bone",
+            "hi": "इसके अधिक करीब: कोहनी के बाहरी उभार पर दर्द"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Aching or sharp pain on the OUTER bony bump of the elbow when gripping a cup, turning a do",
+            "hi": "कप पकड़ने, दरवाजे का हैंडल घुमाने या सामान उठाने पर कोहनी के बाहरी हिस्से में तेज दर्द।"
+          },
+          "conditionId": "cond_tennis_elbow"
+        },
+        {
+          "id": "arm_elbow_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Skin turns red, hot, very painful, or you develop fever (Needs urgent antibiotics)",
+            "hi": "चेतावनी संकेत भी मौजूद है: त्वचा लाल, गर्म, बहुत दुखती हो या बुखार आए तो तुरंत डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_elbow_bursitis"
+        }
+      ]
+    },
+    {
+      "id": "arm_forearm_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "arm_forearm_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Sore tight muscle when flexing or lifting",
+            "hi": "मुख्य रूप से यह है: हाथ मोड़ने या उठाने पर खिंचाव"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull tightness, soreness, or cramping in the upper arm or forearm after workouts, carrying",
+            "hi": "कसरत, भारी बैग उठाने या लगातार टाइपिंग के बाद बांह की मांसपेशियों में खिंचाव और थकान।"
+          },
+          "conditionId": "cond_arm_muscle_strain"
+        },
+        {
+          "id": "arm_forearm_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Tender outer elbow bone",
+            "hi": "इसके अधिक करीब: कोहनी के बाहरी उभार पर दर्द"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Aching or sharp pain on the OUTER bony bump of the elbow when gripping a cup, turning a do",
+            "hi": "कप पकड़ने, दरवाजे का हैंडल घुमाने या सामान उठाने पर कोहनी के बाहरी हिस्से में तेज दर्द।"
+          },
+          "conditionId": "cond_tennis_elbow"
+        },
+        {
+          "id": "arm_forearm_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Sudden bulge in upper arm after lifting, severe bruising, or hand tingling",
+            "hi": "चेतावनी संकेत भी मौजूद है: अचानक मांसपेशी में गांठ उभरे या हाथ में झुनझुनी आए"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_arm_muscle_strain"
+        }
+      ]
+    },
+    {
+      "id": "arm_forearm_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "arm_forearm_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Radiating pain from neck into one arm",
+            "hi": "मुख्य रूप से यह है: गर्दन से एक बांह तक फैलता दर्द"
+          },
+          "image": "assets/images/regions/region_neck.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp, burning, or electric pain traveling from the neck into the shoulder blade, arm, or ",
+            "hi": "गर्दन से कंधे, बांह या उंगलियों तक जाने वाला तेज दर्द, जलन या झुनझुनी-सुन्नपन।"
+          },
+          "conditionId": "cond_cervical_radiculopathy"
+        },
+        {
+          "id": "arm_forearm_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Stiffness turning head left or right",
+            "hi": "इसके अधिक करीब: गर्दन घुमाने में अकड़न और दर्द"
+          },
+          "image": "assets/images/regions/region_neck.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sore, tight muscles on the back or side of the neck making it hard to turn your head, ofte",
+            "hi": "गलत तकिए पर सोने या लंबे समय तक सिर झुकाकर मोबाइल/लैपटॉप देखने के बाद गर्दन में अकड़न और द"
+          },
+          "conditionId": "cond_neck_strain"
+        },
+        {
+          "id": "arm_forearm_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Progressive arm/hand weakness or trouble walking/balance (urgent evaluation)",
+            "hi": "चेतावनी संकेत भी मौजूद है: हाथ की ताकत तेजी से कम हो या चलने में असंतुलन हो तो तुरंत दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_cervical_radiculopathy"
+        }
+      ]
+    },
+    {
+      "id": "arm_shoulder_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "arm_shoulder_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Pain and swelling immediately after fall/impact",
+            "hi": "मुख्य रूप से यह है: चोट के तुरंत बाद दर्द और सूजन"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sudden shoulder pain, swelling, bruising, or visible shape change immediately after a fall",
+            "hi": "गिरने, टकराने या तेज झटके के तुरंत बाद कंधे में तेज दर्द, सूजन या आकार बदलना।"
+          },
+          "conditionId": "cond_shoulder_injury"
+        },
+        {
+          "id": "arm_shoulder_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Pain raising arm overhead or behind back",
+            "hi": "इसके अधिक करीब: हाथ ऊपर या पीछे ले जाने में दर्द"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp catch or deep ache on the outer shoulder when lifting your arm overhead, combing hai",
+            "hi": "हाथ ऊपर उठाते समय, बाल संवारते समय या उस तरफ करवट लेकर सोने पर कंधे के बाहरी हिस्से में चु"
+          },
+          "conditionId": "cond_rotator_cuff"
+        },
+        {
+          "id": "arm_shoulder_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Joint looks visibly out of place, severe deformity, or hand feels numb/cold (Go to ER immediately)",
+            "hi": "चेतावनी संकेत भी मौजूद है: जोड़ खिसका दिखे या हाथ सुन्न/ठंडा लगे तो तुरंत इमरजेंसी जाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_shoulder_injury"
+        }
+      ]
+    },
+    {
+      "id": "arm_shoulder_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "arm_shoulder_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Pain raising arm overhead or behind back",
+            "hi": "मुख्य रूप से यह है: हाथ ऊपर या पीछे ले जाने में दर्द"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp catch or deep ache on the outer shoulder when lifting your arm overhead, combing hai",
+            "hi": "हाथ ऊपर उठाते समय, बाल संवारते समय या उस तरफ करवट लेकर सोने पर कंधे के बाहरी हिस्से में चु"
+          },
+          "conditionId": "cond_rotator_cuff"
+        },
+        {
+          "id": "arm_shoulder_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Severe stiffness in all directions",
+            "hi": "इसके अधिक करीब: हर दिशा में कंधा घुमाने में जकड़न"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Gradually worsening dull shoulder pain accompanied by major stiffness — making it hard to ",
+            "hi": "धीरे-धीरे बढ़ने वाला कंधे का दर्द और अत्यधिक जकड़न, जिससे हाथ ऊपर या पीठ के पीछे ले जाना ब"
+          },
+          "conditionId": "cond_frozen_shoulder"
+        },
+        {
+          "id": "arm_shoulder_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Unable to lift arm at all after a fall or sudden pop",
+            "hi": "चेतावनी संकेत भी मौजूद है: गिरने के बाद हाथ बिल्कुल न उठे तो तुरंत हड्डी डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_rotator_cuff"
+        }
+      ]
+    },
+    {
+      "id": "arm_shoulder_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "arm_shoulder_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Severe stiffness in all directions",
+            "hi": "मुख्य रूप से यह है: हर दिशा में कंधा घुमाने में जकड़न"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Gradually worsening dull shoulder pain accompanied by major stiffness — making it hard to ",
+            "hi": "धीरे-धीरे बढ़ने वाला कंधे का दर्द और अत्यधिक जकड़न, जिससे हाथ ऊपर या पीठ के पीछे ले जाना ब"
+          },
+          "conditionId": "cond_frozen_shoulder"
+        },
+        {
+          "id": "arm_shoulder_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Pain raising arm overhead or behind back",
+            "hi": "इसके अधिक करीब: हाथ ऊपर या पीछे ले जाने में दर्द"
+          },
+          "image": "assets/images/regions/region_arm.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp catch or deep ache on the outer shoulder when lifting your arm overhead, combing hai",
+            "hi": "हाथ ऊपर उठाते समय, बाल संवारते समय या उस तरफ करवट लेकर सोने पर कंधे के बाहरी हिस्से में चु"
+          },
+          "conditionId": "cond_rotator_cuff"
+        },
+        {
+          "id": "arm_shoulder_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Sudden severe swelling, fever, or weakness in hand",
+            "hi": "चेतावनी संकेत भी मौजूद है: अचानक सूजन, बुखार या हाथ में कमजोरी"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_frozen_shoulder"
+        }
+      ]
+    },
+    {
+      "id": "back_flank_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "back_flank_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Severe sharp waves of pain on one side flank",
+            "hi": "मुख्य रूप से यह है: बगल में लहरों जैसा बहुत तेज दर्द"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Intense, sharp wave-like pain in one side flank (below ribs) that often shifts downward to",
+            "hi": "एक तरफ बगल (पसलियों के नीचे) में लहरों की तरह उठने वाला बहुत तेज दर्द, जो नीचे कमर या ग्रो"
+          },
+          "conditionId": "cond_kidney_stone"
+        },
+        {
+          "id": "back_flank_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Flank/side back pain with fever and chills",
+            "hi": "इसके अधिक करीब: बगल दर्द के साथ तेज बुखार और कंपकंपी"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull or throbbing pain in one flank/side back paired with high fever, shivering chills, na",
+            "hi": "बगल या कमर के ऊपरी हिस्से में दर्द के साथ तेज बुखार, ठंड लगकर कंपकंपी, मतली या पेशाब में ज"
+          },
+          "conditionId": "cond_kidney_infection_urgent"
+        },
+        {
+          "id": "back_flank_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: High fever with chills, inability to urinate, or uncontrollable vomiting (Go to ER immediately)",
+            "hi": "चेतावनी संकेत भी मौजूद है: तेज बुखार-कंपकंपी, पेशाब रुकना या लगातार उल्टी होने पर तुरंत इमरजेंसी जाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_kidney_stone"
+        }
+      ]
+    },
+    {
+      "id": "back_flank_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "back_flank_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Flank/side back pain with fever and chills",
+            "hi": "मुख्य रूप से यह है: बगल दर्द के साथ तेज बुखार और कंपकंपी"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull or throbbing pain in one flank/side back paired with high fever, shivering chills, na",
+            "hi": "बगल या कमर के ऊपरी हिस्से में दर्द के साथ तेज बुखार, ठंड लगकर कंपकंपी, मतली या पेशाब में ज"
+          },
+          "conditionId": "cond_kidney_infection_urgent"
+        },
+        {
+          "id": "back_flank_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Burning or stinging sensation while urinating",
+            "hi": "इसके अधिक करीब: पेशाब में जलन या चुभन"
+          },
+          "image": "assets/images/regions/region_abdomen.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Stinging or burning while urinating, frequent urgent trips to pass small amounts, and dull",
+            "hi": "पेशाब करते समय जलन या चुभन, बार-बार थोड़ा पेशाब आना और निचले पेट में हल्का दबाव।"
+          },
+          "conditionId": "cond_uti"
+        },
+        {
+          "id": "back_flank_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Confusion, rapid breathing, or vomiting prevents swallowing fluids (Go to ER immediately)",
+            "hi": "चेतावनी संकेत भी मौजूद है: भ्रम, तेज सांस या लगातार उल्टी होने पर तुरंत इमरजेंसी जाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_kidney_infection_urgent"
+        }
+      ]
+    },
+    {
+      "id": "back_flank_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "back_flank_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Achy stiff lower back worse bending forward",
+            "hi": "मुख्य रूप से यह है: आगे झुकने पर बढ़ता कमर दर्द"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull aching or stiff lower back pain that worsens with bending, sitting long, or getting o",
+            "hi": "झुकने, ज्यादा देर बैठने या सुबह उठने पर कमर के निचले हिस्से में जकड़न और दर्द, बिना पैर मे"
+          },
+          "conditionId": "cond_lumbar_strain"
+        },
+        {
+          "id": "back_flank_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Shooting pain down one buttock and leg",
+            "hi": "इसके अधिक करीब: एक कूल्हे से पैर के नीचे तक जाता दर्द"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp, burning, or electric-shock pain starting in the lower back or buttock and shooting ",
+            "hi": "कमर या कूल्हे से शुरू होकर एक पैर के पीछे तक जाने वाला बिजली जैसा तेज दर्द, जलन या झुनझुनी"
+          },
+          "conditionId": "cond_sciatica"
+        },
+        {
+          "id": "back_flank_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain shoots below the knee, causes leg weakness, or lasts over 3–4 weeks",
+            "hi": "चेतावनी संकेत भी मौजूद है: दर्द घुटने से नीचे जाए, पैर में कमजोरी हो या 3–4 हफ्ते बना रहे"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_lumbar_strain"
+        }
+      ]
+    },
+    {
+      "id": "back_upper_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "back_upper_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Burning tightness between shoulder blades",
+            "hi": "मुख्य रूप से यह है: कंधों के बीच जकड़न और खिंचाव"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Tight aching knots between the shoulder blades that build up after long hours hunched over",
+            "hi": "लंबे समय तक झुककर कंप्यूटर पर काम करने या ड्राइविंग के बाद दोनों कंधों के बीच जकड़न और दर्"
+          },
+          "conditionId": "cond_upper_back_posture"
+        },
+        {
+          "id": "back_upper_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Sharp catch on twisting or bending",
+            "hi": "इसके अधिक करीब: मुड़ने या झुकने पर चुभता दर्द"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp localized catch in the mid-back when twisting, reaching, or taking a full breath aft",
+            "hi": "झुकने, सामान उठाने या अचानक मुड़ने के बाद पीठ के बीच में तेज चुभन या खिंचाव।"
+          },
+          "conditionId": "cond_thoracic_strain"
+        },
+        {
+          "id": "back_upper_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain paired with chest tightness, breathlessness, or fever",
+            "hi": "चेतावनी संकेत भी मौजूद है: छाती में दबाव, सांस फूलना या बुखार हो तो तुरंत जांच कराएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_upper_back_posture"
+        }
+      ]
+    },
+    {
+      "id": "back_upper_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "back_upper_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Sharp catch on twisting or bending",
+            "hi": "मुख्य रूप से यह है: मुड़ने या झुकने पर चुभता दर्द"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp localized catch in the mid-back when twisting, reaching, or taking a full breath aft",
+            "hi": "झुकने, सामान उठाने या अचानक मुड़ने के बाद पीठ के बीच में तेज चुभन या खिंचाव।"
+          },
+          "conditionId": "cond_thoracic_strain"
+        },
+        {
+          "id": "back_upper_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Burning tightness between shoulder blades",
+            "hi": "इसके अधिक करीब: कंधों के बीच जकड़न और खिंचाव"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Tight aching knots between the shoulder blades that build up after long hours hunched over",
+            "hi": "लंबे समय तक झुककर कंप्यूटर पर काम करने या ड्राइविंग के बाद दोनों कंधों के बीच जकड़न और दर्"
+          },
+          "conditionId": "cond_upper_back_posture"
+        },
+        {
+          "id": "back_upper_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain radiates around front chest with breathlessness or lasts over 2 weeks",
+            "hi": "चेतावनी संकेत भी मौजूद है: दर्द छाती तक फैले, सांस फूले या 2 हफ्ते में न जाए"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_thoracic_strain"
+        }
+      ]
+    },
+    {
+      "id": "chest_wall_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "chest_wall_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Pinpoint tender spot when pressed",
+            "hi": "मुख्य रूप से यह है: उंगली से दबाने पर तय जगह पर दर्द"
+          },
+          "image": "assets/images/regions/region_chest.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp, localized tenderness along the front breastbone or ribs that clearly hurts MORE whe",
+            "hi": "सीने के सामने पसलियों के जोड़ पर तीखा दर्द, जो उंगली से दबाने, करवट लेने या गहरी सांस लेने"
+          },
+          "conditionId": "cond_costochondritis"
+        },
+        {
+          "id": "chest_wall_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Soreness triggered by arm movement or twisting",
+            "hi": "इसके अधिक करीब: हाथ हिलाने या मुड़ने पर दर्द"
+          },
+          "image": "assets/images/regions/region_chest.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sore aching pull across the chest or side ribs starting after exercise, heavy lifting, or ",
+            "hi": "कसरत, भारी सामान उठाने या लगातार तेज खांसी के बाद छाती या बगल की मांसपेशी में खिंचाव।"
+          },
+          "conditionId": "cond_chest_muscle_strain"
+        },
+        {
+          "id": "chest_wall_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain feels crushing/deep, spreads to arm/jaw, or brings breathlessness/sweating (Go to ER)",
+            "hi": "चेतावनी संकेत भी मौजूद है: दबाव जैसा गहरा दर्द, पसीना या सांस फूलने पर तुरंत इमरजेंसी जाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_costochondritis"
+        }
+      ]
+    },
+    {
+      "id": "chest_wall_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "chest_wall_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Soreness triggered by arm movement or twisting",
+            "hi": "मुख्य रूप से यह है: हाथ हिलाने या मुड़ने पर दर्द"
+          },
+          "image": "assets/images/regions/region_chest.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sore aching pull across the chest or side ribs starting after exercise, heavy lifting, or ",
+            "hi": "कसरत, भारी सामान उठाने या लगातार तेज खांसी के बाद छाती या बगल की मांसपेशी में खिंचाव।"
+          },
+          "conditionId": "cond_chest_muscle_strain"
+        },
+        {
+          "id": "chest_wall_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Pinpoint tender spot when pressed",
+            "hi": "इसके अधिक करीब: उंगली से दबाने पर तय जगह पर दर्द"
+          },
+          "image": "assets/images/regions/region_chest.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp, localized tenderness along the front breastbone or ribs that clearly hurts MORE whe",
+            "hi": "सीने के सामने पसलियों के जोड़ पर तीखा दर्द, जो उंगली से दबाने, करवट लेने या गहरी सांस लेने"
+          },
+          "conditionId": "cond_costochondritis"
+        },
+        {
+          "id": "chest_wall_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Shortness of breath, fever, or pain at rest without movement",
+            "hi": "चेतावनी संकेत भी मौजूद है: सांस फूलना, बुखार या बिना हिले भी तेज दर्द"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_chest_muscle_strain"
+        }
+      ]
+    },
+    {
+      "id": "chest_wall_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "chest_wall_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: One-sided burning or tingling band",
+            "hi": "मुख्य रूप से यह है: केवल एक तरफ पट्टी जैसा जलन दर्द"
+          },
+          "image": "assets/images/regions/region_chest.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Burning, tingling, or hypersensitive band of pain strictly on ONE side of the chest or bac",
+            "hi": "छाती या पीठ के केवल एक तरफ पट्टी के आकार में तेज जलन या झनझनाहट, और कुछ दिन में छोटे फफोलो"
+          },
+          "conditionId": "cond_shingles"
+        },
+        {
+          "id": "chest_wall_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Pinpoint tender spot when pressed",
+            "hi": "इसके अधिक करीब: उंगली से दबाने पर तय जगह पर दर्द"
+          },
+          "image": "assets/images/regions/region_chest.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp, localized tenderness along the front breastbone or ribs that clearly hurts MORE whe",
+            "hi": "सीने के सामने पसलियों के जोड़ पर तीखा दर्द, जो उंगली से दबाने, करवट लेने या गहरी सांस लेने"
+          },
+          "conditionId": "cond_costochondritis"
+        },
+        {
+          "id": "chest_wall_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Rash appears near the eye or forehead (Urgent eye check required)",
+            "hi": "चेतावनी संकेत भी मौजूद है: दाने आंख या माथे के पास हों तो तुरंत डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_shingles"
+        }
+      ]
+    },
+    {
+      "id": "foot_ankle_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "foot_ankle_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Swelling and tenderness around ankle bone",
+            "hi": "मुख्य रूप से यह है: टखने के किनारे सूजन और दर्द"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Pain, puffiness, and bruising around the outer or inner ankle right after rolling or twist",
+            "hi": "सीढ़ी या ऊबड़-खाबड़ जगह पर पैर मुड़ने के बाद टखने के आसपास सूजन, दर्द और नील पड़ना।"
+          },
+          "conditionId": "cond_ankle_sprain"
+        },
+        {
+          "id": "foot_ankle_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Back-of-ankle stiffness in morning",
+            "hi": "इसके अधिक करीब: सुबह टखने के पीछे अकड़न"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Stiffness and aching along the thick cord at the back of the ankle above the heel — most n",
+            "hi": "एड़ी के ठीक ऊपर पीछे की मोटी नस (टेंडन) में सुबह के समय जकड़न और चलने की शुरुआत में दर्द।"
+          },
+          "conditionId": "cond_achilles_tendinitis"
+        },
+        {
+          "id": "foot_ankle_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Cannot take 4 steps on the foot or direct bone edge is sharply tender (Get an X-ray)",
+            "hi": "चेतावनी संकेत भी मौजूद है: 4 कदम भी न चल पाएं या हड्डी छूने पर तेज दर्द हो तो एक्स-रे कराएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_ankle_sprain"
+        }
+      ]
+    },
+    {
+      "id": "foot_ankle_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "foot_ankle_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Back-of-ankle stiffness in morning",
+            "hi": "मुख्य रूप से यह है: सुबह टखने के पीछे अकड़न"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Stiffness and aching along the thick cord at the back of the ankle above the heel — most n",
+            "hi": "एड़ी के ठीक ऊपर पीछे की मोटी नस (टेंडन) में सुबह के समय जकड़न और चलने की शुरुआत में दर्द।"
+          },
+          "conditionId": "cond_achilles_tendinitis"
+        },
+        {
+          "id": "foot_ankle_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Stabbing heel pain on first morning steps",
+            "hi": "इसके अधिक करीब: सुबह पहले कदम में एड़ी में तेज चुभन"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp stabbing pain under the bottom of the heel on your very first steps out of bed in th",
+            "hi": "सुबह बिस्तर से उतरकर पहले कुछ कदम रखते ही एड़ी के नीचे तेज चुभने वाला दर्द, जो थोड़ा चलने "
+          },
+          "conditionId": "cond_plantar_fasciitis"
+        },
+        {
+          "id": "foot_ankle_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Sudden loud pop behind ankle and inability to stand on tiptoes (Urgent orthopedic check)",
+            "hi": "चेतावनी संकेत भी मौजूद है: अचानक चटक की आवाज आए या पंजे पर खड़े न हो पाएं तो तुरंत डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_achilles_tendinitis"
+        }
+      ]
+    },
+    {
+      "id": "foot_heel_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "foot_heel_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Stabbing heel pain on first morning steps",
+            "hi": "मुख्य रूप से यह है: सुबह पहले कदम में एड़ी में तेज चुभन"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp stabbing pain under the bottom of the heel on your very first steps out of bed in th",
+            "hi": "सुबह बिस्तर से उतरकर पहले कुछ कदम रखते ही एड़ी के नीचे तेज चुभने वाला दर्द, जो थोड़ा चलने "
+          },
+          "conditionId": "cond_plantar_fasciitis"
+        },
+        {
+          "id": "foot_heel_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Tired dull ache along foot arch",
+            "hi": "इसके अधिक करीब: तलवे के बीच हल्का थका हुआ दर्द"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull tired aching across the middle arch and sole of both feet after long standing, walkin",
+            "hi": "लंबे समय खड़े रहने या सख्त सपाट चप्पल पहनने के बाद दोनों पैरों के तलवों और बीच के हिस्से म"
+          },
+          "conditionId": "cond_flat_foot_strain"
+        },
+        {
+          "id": "foot_heel_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Heel pain worsens steadily past 4–6 weeks or numbness develops in foot",
+            "hi": "चेतावनी संकेत भी मौजूद है: 4–6 हफ्ते में आराम न मिले या पैर सुन्न लगे"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_plantar_fasciitis"
+        }
+      ]
+    },
+    {
+      "id": "foot_heel_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "foot_heel_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Tired dull ache along foot arch",
+            "hi": "मुख्य रूप से यह है: तलवे के बीच हल्का थका हुआ दर्द"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull tired aching across the middle arch and sole of both feet after long standing, walkin",
+            "hi": "लंबे समय खड़े रहने या सख्त सपाट चप्पल पहनने के बाद दोनों पैरों के तलवों और बीच के हिस्से म"
+          },
+          "conditionId": "cond_flat_foot_strain"
+        },
+        {
+          "id": "foot_heel_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Stabbing heel pain on first morning steps",
+            "hi": "इसके अधिक करीब: सुबह पहले कदम में एड़ी में तेज चुभन"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp stabbing pain under the bottom of the heel on your very first steps out of bed in th",
+            "hi": "सुबह बिस्तर से उतरकर पहले कुछ कदम रखते ही एड़ी के नीचे तेज चुभने वाला दर्द, जो थोड़ा चलने "
+          },
+          "conditionId": "cond_plantar_fasciitis"
+        },
+        {
+          "id": "foot_heel_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Swelling in one foot only or sharp pain on a single bone",
+            "hi": "चेतावनी संकेत भी मौजूद है: केवल एक पैर सूजे या एक जगह तेज चुभता दर्द हो"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_flat_foot_strain"
+        }
+      ]
+    },
+    {
+      "id": "foot_toes_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "foot_toes_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Red, hot, intensely swollen big toe joint",
+            "hi": "मुख्य रूप से यह है: अंगूठे के जोड़ में लाल, गर्म और तेज सूजन"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sudden, intense, hot, red, and throbbing swelling of the BIG TOE joint — often starting ov",
+            "hi": "अचानक रात में पैर के अंगूठे के जोड़ में बहुत तेज दर्द, लाली, गर्माहट और सूजन — चादर छूने स"
+          },
+          "conditionId": "cond_gout"
+        },
+        {
+          "id": "foot_toes_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Sharp tenderness along one edge of big toenail",
+            "hi": "इसके अधिक करीब: अंगूठे के नाखून किनारे तेज चुभन"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Painful, red, tender swelling on one side corner of the big toenail where the nail edge pr",
+            "hi": "पैर के अंगूठे के नाखून का किनारा त्वचा में धंस जाने से किनारे पर लाली, सूजन और दबाने पर ते"
+          },
+          "conditionId": "cond_ingrown_toenail"
+        },
+        {
+          "id": "foot_toes_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: High fever and chills accompany the hot joint (Urgent check to rule out joint infection)",
+            "hi": "चेतावनी संकेत भी मौजूद है: यदि तेज बुखार और कंपकंपी भी हो तो तुरंत अस्पताल दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_gout"
+        }
+      ]
+    },
+    {
+      "id": "foot_toes_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "foot_toes_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Itchy peeling or cracked skin between toes",
+            "hi": "मुख्य रूप से यह है: उंगलियों के बीच खुजली और पपड़ी"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Itchy, burning, white soggy or peeling skin tucked between the toes, often worse after swe",
+            "hi": "पैर की उंगलियों के बीच खुजली, जलन, सफेद गीली या उखड़ती त्वचा — खासकर पसीने या बारिश में।"
+          },
+          "conditionId": "cond_athletes_foot"
+        },
+        {
+          "id": "foot_toes_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Ring-shaped itchy patch with raised scaly border",
+            "hi": "इसके अधिक करीब: उभरे किनारे वाला गोल खुजलीदार दाद"
+          },
+          "image": "assets/images/regions/region_whole_body.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Circular or oval itchy rash with a clearer center and a slightly raised, red, scaly outer ",
+            "hi": "गोलाकार या अंडाकार खुजलीदार दाद, जिसका बाहरी किनारा हल्का उभरा व लाल और बीच का हिस्सा साफ "
+          },
+          "conditionId": "cond_fungal_ringworm"
+        },
+        {
+          "id": "foot_toes_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Spreading redness, pus, swelling, or you have diabetes (See doctor promptly)",
+            "hi": "चेतावनी संकेत भी मौजूद है: लाली फैले, मवाद आए या डायबिटीज हो तो तुरंत डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_athletes_foot"
+        }
+      ]
+    },
+    {
+      "id": "foot_toes_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "foot_toes_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Sharp tenderness along one edge of big toenail",
+            "hi": "मुख्य रूप से यह है: अंगूठे के नाखून किनारे तेज चुभन"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Painful, red, tender swelling on one side corner of the big toenail where the nail edge pr",
+            "hi": "पैर के अंगूठे के नाखून का किनारा त्वचा में धंस जाने से किनारे पर लाली, सूजन और दबाने पर ते"
+          },
+          "conditionId": "cond_ingrown_toenail"
+        },
+        {
+          "id": "foot_toes_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Red swollen tender nail edge",
+            "hi": "इसके अधिक करीब: नाखून के किनारे लाल सूजन व दर्द"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Red, throbbing, swollen skin right along the side edge of a fingernail, sometimes with a t",
+            "hi": "नाखून के किनारे की त्वचा लाल, सूजी और दुखती हुई, कभी छोटा सफेद मवाद का बिंदु दिखना।"
+          },
+          "conditionId": "cond_paronychia"
+        },
+        {
+          "id": "foot_toes_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pus drainage, spreading redness, or if you have diabetes (See doctor promptly)",
+            "hi": "चेतावनी संकेत भी मौजूद है: मवाद आए, लाली बढ़े या डायबिटीज हो तो तुरंत डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_ingrown_toenail"
+        }
+      ]
+    },
+    {
+      "id": "hand_fingers_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hand_fingers_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Morning stiffness in multiple finger joints",
+            "hi": "मुख्य रूप से यह है: सुबह कई उंगलियों के जोड़ों में जकड़न"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Stiff, aching, or mildly swollen finger joints — often most noticeable in the morning or w",
+            "hi": "उंगलियों के जोड़ों में दर्द, हल्की सूजन और खासकर सुबह के समय जकड़न महसूस होना।"
+          },
+          "conditionId": "cond_hand_arthritis"
+        },
+        {
+          "id": "hand_fingers_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Finger clicks or locks when bending/straightening",
+            "hi": "इसके अधिक करीब: उंगली मोड़ने-सीधी करने में कट से अटकना"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A finger or thumb catches, clicks, or locks in a bent position and then pops straight, wit",
+            "hi": "उंगली या अंगूठा मोड़ने पर अटक जाता है और झटके से सीधा होता है, हथेली की जड़ में हल्की दुखत"
+          },
+          "conditionId": "cond_trigger_finger"
+        },
+        {
+          "id": "hand_fingers_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Warm red swollen joints in both hands with fatigue or morning stiffness >30 min",
+            "hi": "चेतावनी संकेत भी मौजूद है: दोनों हाथों में लाल सूजन, थकान या 30 मिनट से ज्यादा सुबह की जकड़न"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_hand_arthritis"
+        }
+      ]
+    },
+    {
+      "id": "hand_fingers_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hand_fingers_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Finger clicks or locks when bending/straightening",
+            "hi": "मुख्य रूप से यह है: उंगली मोड़ने-सीधी करने में कट से अटकना"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A finger or thumb catches, clicks, or locks in a bent position and then pops straight, wit",
+            "hi": "उंगली या अंगूठा मोड़ने पर अटक जाता है और झटके से सीधा होता है, हथेली की जड़ में हल्की दुखत"
+          },
+          "conditionId": "cond_trigger_finger"
+        },
+        {
+          "id": "hand_fingers_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Morning stiffness in multiple finger joints",
+            "hi": "इसके अधिक करीब: सुबह कई उंगलियों के जोड़ों में जकड़न"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Stiff, aching, or mildly swollen finger joints — often most noticeable in the morning or w",
+            "hi": "उंगलियों के जोड़ों में दर्द, हल्की सूजन और खासकर सुबह के समय जकड़न महसूस होना।"
+          },
+          "conditionId": "cond_hand_arthritis"
+        },
+        {
+          "id": "hand_fingers_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Finger stays completely locked bent or joint becomes hot/red",
+            "hi": "चेतावनी संकेत भी मौजूद है: उंगली पूरी तरह अटक जाए या लाल-गर्म हो जाए"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_trigger_finger"
+        }
+      ]
+    },
+    {
+      "id": "hand_fingers_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hand_fingers_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Red swollen tender nail edge",
+            "hi": "मुख्य रूप से यह है: नाखून के किनारे लाल सूजन व दर्द"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Red, throbbing, swollen skin right along the side edge of a fingernail, sometimes with a t",
+            "hi": "नाखून के किनारे की त्वचा लाल, सूजी और दुखती हुई, कभी छोटा सफेद मवाद का बिंदु दिखना।"
+          },
+          "conditionId": "cond_paronychia"
+        },
+        {
+          "id": "hand_fingers_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Sharp tenderness along one edge of big toenail",
+            "hi": "इसके अधिक करीब: अंगूठे के नाखून किनारे तेज चुभन"
+          },
+          "image": "assets/images/regions/region_foot.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Painful, red, tender swelling on one side corner of the big toenail where the nail edge pr",
+            "hi": "पैर के अंगूठे के नाखून का किनारा त्वचा में धंस जाने से किनारे पर लाली, सूजन और दबाने पर ते"
+          },
+          "conditionId": "cond_ingrown_toenail"
+        },
+        {
+          "id": "hand_fingers_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pus builds up, redness spreads down the finger, or you have diabetes",
+            "hi": "चेतावनी संकेत भी मौजूद है: मवाद भरे, लाली पूरी उंगली में फैले या डायबिटीज हो तो तुरंत डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_paronychia"
+        }
+      ]
+    },
+    {
+      "id": "hand_wrist_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hand_wrist_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Numbness/tingling in thumb & first 3 fingers",
+            "hi": "मुख्य रूप से यह है: अंगूठे और पहली 3 उंगलियों में सुन्नपन/झुनझुनी"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Tingling, pins-and-needles, or numbness in the thumb, index, and middle fingers — often wa",
+            "hi": "अंगूठे, तर्जनी और मध्यमा उंगली में झुनझुनी या सुन्नपन — खासकर रात में हाथ सुन्न होकर नींद "
+          },
+          "conditionId": "cond_carpal_tunnel"
+        },
+        {
+          "id": "hand_wrist_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Pain at thumb side of wrist when gripping",
+            "hi": "इसके अधिक करीब: पकड़ने या अंगूठा हिलाने पर कलाई में दर्द"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp or burning pain on the thumb side of the wrist when scrolling on a phone, lifting a ",
+            "hi": "मोबाइल चलाने, बच्चे को उठाने या कपड़ा निचोड़ने पर कलाई के अंगूठे वाली तरफ तेज चुभन या जलन।"
+          },
+          "conditionId": "cond_de_quervain"
+        },
+        {
+          "id": "hand_wrist_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Constant numbness, dropping objects, or thinning thumb-base muscle",
+            "hi": "चेतावनी संकेत भी मौजूद है: लगातार सुन्नपन रहे या चीजें हाथ से छूटने लगें तो डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_carpal_tunnel"
+        }
+      ]
+    },
+    {
+      "id": "hand_wrist_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hand_wrist_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Pain at thumb side of wrist when gripping",
+            "hi": "मुख्य रूप से यह है: पकड़ने या अंगूठा हिलाने पर कलाई में दर्द"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp or burning pain on the thumb side of the wrist when scrolling on a phone, lifting a ",
+            "hi": "मोबाइल चलाने, बच्चे को उठाने या कपड़ा निचोड़ने पर कलाई के अंगूठे वाली तरफ तेज चुभन या जलन।"
+          },
+          "conditionId": "cond_de_quervain"
+        },
+        {
+          "id": "hand_wrist_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Numbness/tingling in thumb & first 3 fingers",
+            "hi": "इसके अधिक करीब: अंगूठे और पहली 3 उंगलियों में सुन्नपन/झुनझुनी"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Tingling, pins-and-needles, or numbness in the thumb, index, and middle fingers — often wa",
+            "hi": "अंगूठे, तर्जनी और मध्यमा उंगली में झुनझुनी या सुन्नपन — खासकर रात में हाथ सुन्न होकर नींद "
+          },
+          "conditionId": "cond_carpal_tunnel"
+        },
+        {
+          "id": "hand_wrist_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain fails to improve after 2–3 weeks of rest",
+            "hi": "चेतावनी संकेत भी मौजूद है: 2–3 हफ्ते आराम के बाद भी दर्द न घटे"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_de_quervain"
+        }
+      ]
+    },
+    {
+      "id": "hand_wrist_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hand_wrist_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Swelling and tenderness after fall or twist",
+            "hi": "मुख्य रूप से यह है: गिरने या मुड़ने के बाद सूजन और दर्द"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Pain, swelling, tenderness, or bruising around the wrist right after falling onto an outst",
+            "hi": "हाथ के बल गिरने या कलाई मुड़ने के बाद सूजन, दर्द और हिलाने में कठिनाई।"
+          },
+          "conditionId": "cond_wrist_sprain"
+        },
+        {
+          "id": "hand_wrist_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Pain at thumb side of wrist when gripping",
+            "hi": "इसके अधिक करीब: पकड़ने या अंगूठा हिलाने पर कलाई में दर्द"
+          },
+          "image": "assets/images/regions/region_hand.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp or burning pain on the thumb side of the wrist when scrolling on a phone, lifting a ",
+            "hi": "मोबाइल चलाने, बच्चे को उठाने या कपड़ा निचोड़ने पर कलाई के अंगूठे वाली तरफ तेज चुभन या जलन।"
+          },
+          "conditionId": "cond_de_quervain"
+        },
+        {
+          "id": "hand_wrist_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Visible bend/deformity, severe pain, or tender thumb-base hollow (Get an X-ray)",
+            "hi": "चेतावनी संकेत भी मौजूद है: टेढ़ापन, असहनीय दर्द या अंगूठे के पास तेज दर्द हो तो एक्स-रे कराएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_wrist_sprain"
+        }
+      ]
+    },
+    {
+      "id": "head_back_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_back_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Ache at base of skull worse after screen use",
+            "hi": "मुख्य रूप से यह है: स्क्रीन के बाद सिर के पीछे दर्द"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A steady dull ache starting at the base of the skull and creeping up the back of the head ",
+            "hi": "सिर के निचले पिछले हिस्से से शुरू होकर ऊपर की ओर फैलने वाला भारीपन व दर्द, जो झुकी हुई मुद"
+          },
+          "conditionId": "cond_cervicogenic_headache"
+        },
+        {
+          "id": "head_back_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Stiffness turning head left or right",
+            "hi": "इसके अधिक करीब: गर्दन घुमाने में अकड़न और दर्द"
+          },
+          "image": "assets/images/regions/region_neck.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sore, tight muscles on the back or side of the neck making it hard to turn your head, ofte",
+            "hi": "गलत तकिए पर सोने या लंबे समय तक सिर झुकाकर मोबाइल/लैपटॉप देखने के बाद गर्दन में अकड़न और द"
+          },
+          "conditionId": "cond_neck_strain"
+        },
+        {
+          "id": "head_back_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Numbness in arms, fever, or worsening pain",
+            "hi": "चेतावनी संकेत भी मौजूद है: बांह में सुन्नपन, बुखार या बढ़ता दर्द हो"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_cervicogenic_headache"
+        }
+      ]
+    },
+    {
+      "id": "head_back_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_back_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Sharp shooting or electric scalp zaps",
+            "hi": "मुख्य रूप से यह है: सिर के पीछे तेज झटके जैसा दर्द"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Brief sharp, electric-shock or shooting zaps along the scalp at the back of the head, ofte",
+            "hi": "सिर के पिछले हिस्से की त्वचा में बिजली के झटके जैसा तेज चुभने वाला दर्द, बाल कंघी करने पर "
+          },
+          "conditionId": "cond_occipital_neuralgia"
+        },
+        {
+          "id": "head_back_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Ache at base of skull worse after screen use",
+            "hi": "इसके अधिक करीब: स्क्रीन के बाद सिर के पीछे दर्द"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A steady dull ache starting at the base of the skull and creeping up the back of the head ",
+            "hi": "सिर के निचले पिछले हिस्से से शुरू होकर ऊपर की ओर फैलने वाला भारीपन व दर्द, जो झुकी हुई मुद"
+          },
+          "conditionId": "cond_cervicogenic_headache"
+        },
+        {
+          "id": "head_back_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Sudden severe headache, fever, or vision changes",
+            "hi": "चेतावनी संकेत भी मौजूद है: अचानक बहुत तेज दर्द, बुखार या दृष्टि में बदलाव"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_occipital_neuralgia"
+        }
+      ]
+    },
+    {
+      "id": "head_back_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_back_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: White or yellowish flakes on scalp",
+            "hi": "मुख्य रूप से यह है: सिर में सफेद या पीली पपड़ी"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Itchy, flaky, or mildly red scalp patches without deep headache.",
+            "hi": "सिर की त्वचा पर सूखी या चिपचिपी पपड़ी, खुजली और हल्की लाली।"
+          },
+          "conditionId": "cond_dandruff_dermatitis"
+        },
+        {
+          "id": "head_back_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Dry flaky itchy patches",
+            "hi": "इसके अधिक करीब: सूखे, पपड़ीदार और खुजली वाले धब्बे"
+          },
+          "image": "assets/images/regions/region_whole_body.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dry, rough, flaky, itchy red patches — often in elbow/knee folds, hands, or wherever a new",
+            "hi": "त्वचा पर सूखे, खुरदरे, लाल और खुजलीदार पैच — अक्सर कोहनी/घुटने के मोड़, हाथों या नए साबुन/"
+          },
+          "conditionId": "cond_eczema_dermatitis"
+        },
+        {
+          "id": "head_back_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Oozing sores, thick crusting, or patchy hair loss",
+            "hi": "चेतावनी संकेत भी मौजूद है: घाव से पानी आना, मोटी परत या बाल झड़ने के धब्बे"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_dandruff_dermatitis"
+        }
+      ]
+    },
+    {
+      "id": "head_ears_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_ears_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Spinning room sensation lasting seconds to a minute",
+            "hi": "मुख्य रूप से यह है: कुछ सेकंड से एक मिनट तक चक्कर आना"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Brief episodes where the room feels like it is spinning, triggered by rolling over in bed,",
+            "hi": "बिस्तर पर करवट लेते समय, ऊपर देखते समय या सिर घुमाते समय अचानक कमरा घूमता हुआ महसूस होना।"
+          },
+          "conditionId": "cond_vertigo_bppv"
+        },
+        {
+          "id": "head_ears_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Throbbing deep ear pain, worse lying down",
+            "hi": "इसके अधिक करीब: लेते समय बढ़ने वाला गहरा कान दर्द"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Deep throbbing earache, muffled hearing, or feeling of fullness inside the ear, often foll",
+            "hi": "कान के अंदर गहरा धड़कता दर्द, कम सुनाई देना या कान भरा लगना — अक्सर सर्दी-जुकाम के बाद होत"
+          },
+          "conditionId": "cond_ear_infection"
+        },
+        {
+          "id": "head_ears_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Double vision, slurred speech, severe headache, or leg weakness (ER immediately)",
+            "hi": "चेतावनी संकेत भी मौजूद है: दोहरा दिखना, आवाज लड़खड़ाना या कमजोरी होने पर तुरंत इमरजेंसी जाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_vertigo_bppv"
+        }
+      ]
+    },
+    {
+      "id": "head_ears_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_ears_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Blocked or plugged feeling",
+            "hi": "मुख्य रूप से यह है: कान बंद या भरा हुआ महसूस होना"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Muffled hearing, plugged sensation, or mild ringing in one ear without fever or sharp pain",
+            "hi": "बिना बुखार या तेज दर्द के कान बंद लगना, आवाज कम सुनाई देना या हल्की घंटी जैसा बजना।"
+          },
+          "conditionId": "cond_earwax_buildup"
+        },
+        {
+          "id": "head_ears_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Throbbing deep ear pain, worse lying down",
+            "hi": "इसके अधिक करीब: लेते समय बढ़ने वाला गहरा कान दर्द"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Deep throbbing earache, muffled hearing, or feeling of fullness inside the ear, often foll",
+            "hi": "कान के अंदर गहरा धड़कता दर्द, कम सुनाई देना या कान भरा लगना — अक्सर सर्दी-जुकाम के बाद होत"
+          },
+          "conditionId": "cond_ear_infection"
+        },
+        {
+          "id": "head_ears_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain, dizziness, or fluid discharge develops",
+            "hi": "चेतावनी संकेत भी मौजूद है: दर्द, चक्कर या कान से स्राव शुरू होने पर डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_earwax_buildup"
+        }
+      ]
+    },
+    {
+      "id": "head_jaw_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_jaw_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Ache in front of ear or along jaw",
+            "hi": "मुख्य रूप से यह है: कान के आगे या जबड़े में दर्द"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Aching, clicking, or stiffness near the jaw joint just in front of the ear, often worse wh",
+            "hi": "कान के ठीक आगे जबड़े के जोड़ में दर्द, कट-कट की आवाज या मुंह खोलने-चबाने में अकड़न।"
+          },
+          "conditionId": "cond_tmj_disorder"
+        },
+        {
+          "id": "head_jaw_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Sharp zing with cold, hot, or sweet drinks",
+            "hi": "इसके अधिक करीब: ठंडे, गर्म या मीठे से तेज झनझनाहट"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp twinge or lingering ache in a specific tooth triggered by cold, hot, or sweet foods ",
+            "hi": "ठंडा, गर्म या मीठा खाने पर या चबाने पर किसी खास दांत में तेज झनझनाहट या दर्द होना।"
+          },
+          "conditionId": "cond_tooth_cavity"
+        },
+        {
+          "id": "head_jaw_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Jaw locks open or closed, or severe pain persists",
+            "hi": "चेतावनी संकेत भी मौजूद है: जबड़ा अटक जाए या दर्द लगातार बना रहे"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_tmj_disorder"
+        }
+      ]
+    },
+    {
+      "id": "head_jaw_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_jaw_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Burning small round sore inside mouth",
+            "hi": "मुख्य रूप से यह है: मुंह के अंदर गोल जलने वाला छाला"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Small, shallow white or yellowish sore with a red rim inside the lip, cheek, or tongue tha",
+            "hi": "होंठ, गाल के अंदर या जीभ पर छोटे सफेद-लाल छाले जो मसालेदार या खट्टा खाने पर जलते हैं।"
+          },
+          "conditionId": "cond_mouth_ulcer"
+        },
+        {
+          "id": "head_jaw_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Sharp zing with cold, hot, or sweet drinks",
+            "hi": "इसके अधिक करीब: ठंडे, गर्म या मीठे से तेज झनझनाहट"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp twinge or lingering ache in a specific tooth triggered by cold, hot, or sweet foods ",
+            "hi": "ठंडा, गर्म या मीठा खाने पर या चबाने पर किसी खास दांत में तेज झनझनाहट या दर्द होना।"
+          },
+          "conditionId": "cond_tooth_cavity"
+        },
+        {
+          "id": "head_jaw_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Ulcer lasts longer than 2 weeks without healing or recurs constantly",
+            "hi": "चेतावनी संकेत भी मौजूद है: छाला 2 हफ्ते से ज्यादा न भरे या बार-बार हो"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_mouth_ulcer"
+        }
+      ]
+    },
+    {
+      "id": "head_sinus_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_sinus_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Facial pressure worse leaning forward",
+            "hi": "मुख्य रूप से यह है: आगे झुकने पर चेहरे और माथे में दबाव"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Heavy aching pressure across the cheeks, forehead, or bridge of the nose that feels notice",
+            "hi": "गालों, माथे या नाक के आसपास भारी दबाव और दर्द, जो आगे झुकने पर और बढ़ जाता है।"
+          },
+          "conditionId": "cond_sinusitis"
+        },
+        {
+          "id": "head_sinus_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Repeated sneezing especially in mornings",
+            "hi": "इसके अधिक करीब: सुबह या धूल में लगातार छींकें"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Frequent sneezing bursts, clear watery nose, and itchy nose, palate, or eyes without fever",
+            "hi": "बिना बुखार के बार-बार छींकें आना, नाक से पतला पानी बहना और नाक या आंखों में खुजली होना।"
+          },
+          "conditionId": "cond_allergic_rhinitis"
+        },
+        {
+          "id": "head_sinus_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Symptoms last longer than 10 days or worsen after improving",
+            "hi": "चेतावनी संकेत भी मौजूद है: 10 दिन से अधिक समय तक आराम न मिले"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_sinusitis"
+        }
+      ]
+    },
+    {
+      "id": "head_sinus_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_sinus_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Repeated sneezing especially in mornings",
+            "hi": "मुख्य रूप से यह है: सुबह या धूल में लगातार छींकें"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Frequent sneezing bursts, clear watery nose, and itchy nose, palate, or eyes without fever",
+            "hi": "बिना बुखार के बार-बार छींकें आना, नाक से पतला पानी बहना और नाक या आंखों में खुजली होना।"
+          },
+          "conditionId": "cond_allergic_rhinitis"
+        },
+        {
+          "id": "head_sinus_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Runny or stuffy nose",
+            "hi": "इसके अधिक करीब: नाक बहना या बंद होना"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Runny or stuffy nose, mild scratchy throat, sneezing, and light tiredness that typically p",
+            "hi": "नाक बहना या बंद होना, गले में हल्की खराश, छींकें और हल्की थकान — आमतौर पर 5–7 दिन में ठीक "
+          },
+          "conditionId": "cond_common_cold"
+        },
+        {
+          "id": "head_sinus_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Wheezing, chest tightness, or symptoms disrupt sleep daily",
+            "hi": "चेतावनी संकेत भी मौजूद है: सांस में सीटी आए या रोज नींद खराब हो"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_allergic_rhinitis"
+        }
+      ]
+    },
+    {
+      "id": "head_sinus_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "head_sinus_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Runny or stuffy nose",
+            "hi": "मुख्य रूप से यह है: नाक बहना या बंद होना"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Runny or stuffy nose, mild scratchy throat, sneezing, and light tiredness that typically p",
+            "hi": "नाक बहना या बंद होना, गले में हल्की खराश, छींकें और हल्की थकान — आमतौर पर 5–7 दिन में ठीक "
+          },
+          "conditionId": "cond_common_cold"
+        },
+        {
+          "id": "head_sinus_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Facial pressure worse leaning forward",
+            "hi": "इसके अधिक करीब: आगे झुकने पर चेहरे और माथे में दबाव"
+          },
+          "image": "assets/images/regions/region_head.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Heavy aching pressure across the cheeks, forehead, or bridge of the nose that feels notice",
+            "hi": "गालों, माथे या नाक के आसपास भारी दबाव और दर्द, जो आगे झुकने पर और बढ़ जाता है।"
+          },
+          "conditionId": "cond_sinusitis"
+        },
+        {
+          "id": "head_sinus_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: High fever persists past 3 days or breathing feels heavy",
+            "hi": "चेतावनी संकेत भी मौजूद है: 3 दिन से ज्यादा तेज बुखार रहे या सांस भारी लगे"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_common_cold"
+        }
+      ]
+    },
+    {
+      "id": "hip_groin_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hip_groin_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Soft groin bulge worse standing or coughing",
+            "hi": "मुख्य रूप से यह है: खड़े होने या खांसने पर बढ़ता उभार"
+          },
+          "image": "assets/images/regions/region_hip.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A noticeable soft bulge or heavy dragging ache in the groin that becomes more prominent wh",
+            "hi": "ग्रोइन में मुलायम उभार या भारीपन जो खड़े होने, खांसने या वजन उठाने पर बढ़ता है और लेटने पर"
+          },
+          "conditionId": "cond_inguinal_hernia"
+        },
+        {
+          "id": "hip_groin_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Inner thigh/groin soreness bringing legs together",
+            "hi": "इसके अधिक करीब: पैर पास लाने या चलने में अंदरूनी खिंचाव"
+          },
+          "image": "assets/images/regions/region_hip.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp pull or soreness along the inner thigh/groin starting after running, sudden side-ste",
+            "hi": "दौड़ने, खेलकूद या अचानक पैर फैलने के बाद अंदरूनी जांघ और ग्रोइन में खिंचाव व दर्द।"
+          },
+          "conditionId": "cond_groin_strain"
+        },
+        {
+          "id": "hip_groin_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Bulge turns hard, very painful, red, cannot be pushed back, or causes vomiting (EMERGENCY — go to ER now)",
+            "hi": "चेतावनी संकेत भी मौजूद है: उभार सख्त, लाल, बहुत दुखता हो या उल्टी आए तो तुरंत इमरजेंसी जाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_inguinal_hernia"
+        }
+      ]
+    },
+    {
+      "id": "hip_groin_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hip_groin_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Inner thigh/groin soreness bringing legs together",
+            "hi": "मुख्य रूप से यह है: पैर पास लाने या चलने में अंदरूनी खिंचाव"
+          },
+          "image": "assets/images/regions/region_hip.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp pull or soreness along the inner thigh/groin starting after running, sudden side-ste",
+            "hi": "दौड़ने, खेलकूद या अचानक पैर फैलने के बाद अंदरूनी जांघ और ग्रोइन में खिंचाव व दर्द।"
+          },
+          "conditionId": "cond_groin_strain"
+        },
+        {
+          "id": "hip_groin_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Soft groin bulge worse standing or coughing",
+            "hi": "इसके अधिक करीब: खड़े होने या खांसने पर बढ़ता उभार"
+          },
+          "image": "assets/images/regions/region_hip.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A noticeable soft bulge or heavy dragging ache in the groin that becomes more prominent wh",
+            "hi": "ग्रोइन में मुलायम उभार या भारीपन जो खड़े होने, खांसने या वजन उठाने पर बढ़ता है और लेटने पर"
+          },
+          "conditionId": "cond_inguinal_hernia"
+        },
+        {
+          "id": "hip_groin_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Visible lump/bulge appears, severe bruising, or sudden testicular pain (ER immediately)",
+            "hi": "चेतावनी संकेत भी मौजूद है: कोई उभार दिखे या अचानक तेज दर्द हो तो तुरंत डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_groin_strain"
+        }
+      ]
+    },
+    {
+      "id": "hip_joint_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hip_joint_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Pain lying directly on affected hip",
+            "hi": "मुख्य रूप से यह है: दर्द वाले कूल्हे की तरफ सोने में कठिनाई"
+          },
+          "image": "assets/images/regions/region_hip.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Aching or tender pain over the bony outer point of the hip that flares when lying on that ",
+            "hi": "कूल्हे के बाहरी हिस्से में दर्द जो रात में उस तरफ करवट लेने या सीढ़ी चढ़ने पर बढ़ जाता है।"
+          },
+          "conditionId": "cond_hip_bursitis"
+        },
+        {
+          "id": "hip_joint_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Stiffness after sitting or waking up",
+            "hi": "इसके अधिक करीब: बैठने के बाद उठने पर जकड़न"
+          },
+          "image": "assets/images/regions/region_hip.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Deep aching in the front hip or buttock with stiffness getting up from a chair, putting on",
+            "hi": "कुर्सी से उठने, मोजे पहनने या ज्यादा चलने पर कूल्हे के जोड़ में गहरा दर्द और जकड़न।"
+          },
+          "conditionId": "cond_hip_osteoarthritis"
+        },
+        {
+          "id": "hip_joint_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Pain causes severe limping, fever, or does not improve in 2–3 weeks",
+            "hi": "चेतावनी संकेत भी मौजूद है: लंगड़ाहट हो, बुखार आए या 2–3 हफ्ते में आराम न मिले"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_hip_bursitis"
+        }
+      ]
+    },
+    {
+      "id": "hip_joint_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "hip_joint_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Stiffness after sitting or waking up",
+            "hi": "मुख्य रूप से यह है: बैठने के बाद उठने पर जकड़न"
+          },
+          "image": "assets/images/regions/region_hip.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Deep aching in the front hip or buttock with stiffness getting up from a chair, putting on",
+            "hi": "कुर्सी से उठने, मोजे पहनने या ज्यादा चलने पर कूल्हे के जोड़ में गहरा दर्द और जकड़न।"
+          },
+          "conditionId": "cond_hip_osteoarthritis"
+        },
+        {
+          "id": "hip_joint_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Pain lying directly on affected hip",
+            "hi": "इसके अधिक करीब: दर्द वाले कूल्हे की तरफ सोने में कठिनाई"
+          },
+          "image": "assets/images/regions/region_hip.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Aching or tender pain over the bony outer point of the hip that flares when lying on that ",
+            "hi": "कूल्हे के बाहरी हिस्से में दर्द जो रात में उस तरफ करवट लेने या सीढ़ी चढ़ने पर बढ़ जाता है।"
+          },
+          "conditionId": "cond_hip_bursitis"
+        },
+        {
+          "id": "hip_joint_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Sudden inability to bear weight or severe worsening limp",
+            "hi": "चेतावनी संकेत भी मौजूद है: पैर पर वजन न रखा जाए या अचानक तेज दर्द हो"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_hip_osteoarthritis"
+        }
+      ]
+    },
+    {
+      "id": "leg_knee_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "leg_knee_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Swelling and pain after twisting knee",
+            "hi": "मुख्य रूप से यह है: घुटना मुड़ने के बाद सूजन और दर्द"
+          },
+          "image": "assets/images/regions/region_leg.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Knee pain with swelling, a pop sensation, catching/locking, or feeling like the knee might",
+            "hi": "पैर मुड़ने या झटके के बाद घुटने में सूजन, चटक की आवाज, घुटना अटकना या डगमगाने का अहसास।"
+          },
+          "conditionId": "cond_meniscus_ligament_injury"
+        },
+        {
+          "id": "leg_knee_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Ache around kneecap on stairs or squats",
+            "hi": "इसके अधिक करीब: सीढ़ी चढ़ने या बैठने पर घुटने के आगे दर्द"
+          },
+          "image": "assets/images/regions/region_leg.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull ache around or behind the kneecap that worsens going up/down stairs, squatting, or si",
+            "hi": "घुटने की कटोरी के आसपास हल्का दर्द जो सीढ़ी चढ़ने-उतरने, उकड़ू बैठने या देर तक मोड़कर बैठन"
+          },
+          "conditionId": "cond_runners_knee"
+        },
+        {
+          "id": "leg_knee_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Unable to bear any weight, severe rapid swelling, or knee stuck bent",
+            "hi": "चेतावनी संकेत भी मौजूद है: पैर बिल्कुल न रखा जाए या घुटना पूरी तरह अटक जाए तो तुरंत दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_meniscus_ligament_injury"
+        }
+      ]
+    },
+    {
+      "id": "leg_knee_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "leg_knee_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Ache around kneecap on stairs or squats",
+            "hi": "मुख्य रूप से यह है: सीढ़ी चढ़ने या बैठने पर घुटने के आगे दर्द"
+          },
+          "image": "assets/images/regions/region_leg.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull ache around or behind the kneecap that worsens going up/down stairs, squatting, or si",
+            "hi": "घुटने की कटोरी के आसपास हल्का दर्द जो सीढ़ी चढ़ने-उतरने, उकड़ू बैठने या देर तक मोड़कर बैठन"
+          },
+          "conditionId": "cond_runners_knee"
+        },
+        {
+          "id": "leg_knee_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Morning stiffness easing within 20–30 minutes",
+            "hi": "इसके अधिक करीब: सुबह 20–30 मिनट रहने वाली जकड़न"
+          },
+          "image": "assets/images/regions/region_leg.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Gradual deep knee ache, brief morning stiffness, mild creaking when bending, and soreness ",
+            "hi": "धीरे-धीरे बढ़ने वाला घुटने का गहरा दर्द, सुबह हल्की जकड़न, मोड़ने पर हल्की आवाज और ज्यादा "
+          },
+          "conditionId": "cond_knee_osteoarthritis"
+        },
+        {
+          "id": "leg_knee_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Knee swells heavily, locks, or gives way while walking",
+            "hi": "चेतावनी संकेत भी मौजूद है: घुटना बहुत सूजे, अटक जाए या चलते समय लड़खड़ाए"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_runners_knee"
+        }
+      ]
+    },
+    {
+      "id": "leg_knee_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "leg_knee_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Morning stiffness easing within 20–30 minutes",
+            "hi": "मुख्य रूप से यह है: सुबह 20–30 मिनट रहने वाली जकड़न"
+          },
+          "image": "assets/images/regions/region_leg.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Gradual deep knee ache, brief morning stiffness, mild creaking when bending, and soreness ",
+            "hi": "धीरे-धीरे बढ़ने वाला घुटने का गहरा दर्द, सुबह हल्की जकड़न, मोड़ने पर हल्की आवाज और ज्यादा "
+          },
+          "conditionId": "cond_knee_osteoarthritis"
+        },
+        {
+          "id": "leg_knee_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Ache around kneecap on stairs or squats",
+            "hi": "इसके अधिक करीब: सीढ़ी चढ़ने या बैठने पर घुटने के आगे दर्द"
+          },
+          "image": "assets/images/regions/region_leg.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Dull ache around or behind the kneecap that worsens going up/down stairs, squatting, or si",
+            "hi": "घुटने की कटोरी के आसपास हल्का दर्द जो सीढ़ी चढ़ने-उतरने, उकड़ू बैठने या देर तक मोड़कर बैठन"
+          },
+          "conditionId": "cond_runners_knee"
+        },
+        {
+          "id": "leg_knee_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Knee suddenly turns hot, red, and acutely swollen with fever (Urgent check)",
+            "hi": "चेतावनी संकेत भी मौजूद है: घुटना अचानक लाल, गर्म और सूज जाए या बुखार हो तो तुरंत दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_knee_osteoarthritis"
+        }
+      ]
+    },
+    {
+      "id": "leg_thigh_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "leg_thigh_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Pulling soreness in front or back thigh",
+            "hi": "मुख्य रूप से यह है: जांघ के आगे या पीछे खींचता दर्द"
+          },
+          "image": "assets/images/regions/region_leg.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Tight aching or pulled pain along the front (quadriceps) or back (hamstring) of the thigh ",
+            "hi": "दौड़ने, कसरत या अचानक खिंचाव के बाद जांघ के आगे या पीछे की मांसपेशी में दर्द और जकड़न।"
+          },
+          "conditionId": "cond_thigh_muscle_strain"
+        },
+        {
+          "id": "leg_thigh_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Inner thigh/groin soreness bringing legs together",
+            "hi": "इसके अधिक करीब: पैर पास लाने या चलने में अंदरूनी खिंचाव"
+          },
+          "image": "assets/images/regions/region_hip.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp pull or soreness along the inner thigh/groin starting after running, sudden side-ste",
+            "hi": "दौड़ने, खेलकूद या अचानक पैर फैलने के बाद अंदरूनी जांघ और ग्रोइन में खिंचाव व दर्द।"
+          },
+          "conditionId": "cond_groin_strain"
+        },
+        {
+          "id": "leg_thigh_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Deep bruising, pop sensation, or unable to walk normally",
+            "hi": "चेतावनी संकेत भी मौजूद है: गहरा नील पड़े या चलना मुश्किल हो तो डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_thigh_muscle_strain"
+        }
+      ]
+    },
+    {
+      "id": "leg_thigh_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "leg_thigh_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Burning or numb patch on outer thigh skin",
+            "hi": "मुख्य रूप से यह है: बाहरी जांघ पर जलन या सुन्न हिस्सा"
+          },
+          "image": "assets/images/regions/region_leg.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A distinct patch of burning, tingling, or numbness along the OUTER side of the thigh — wit",
+            "hi": "बाहरी जांघ की त्वचा के एक हिस्से में जलन, झुनझुनी या सुन्नपन — बिना पैर की ताकत कम हुए।"
+          },
+          "conditionId": "cond_meralgia_paresthetica"
+        },
+        {
+          "id": "leg_thigh_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Shooting pain down one buttock and leg",
+            "hi": "इसके अधिक करीब: एक कूल्हे से पैर के नीचे तक जाता दर्द"
+          },
+          "image": "assets/images/regions/region_back.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp, burning, or electric-shock pain starting in the lower back or buttock and shooting ",
+            "hi": "कमर या कूल्हे से शुरू होकर एक पैर के पीछे तक जाने वाला बिजली जैसा तेज दर्द, जलन या झुनझुनी"
+          },
+          "conditionId": "cond_sciatica"
+        },
+        {
+          "id": "leg_thigh_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Weakness in leg muscles or spreading pain into lower leg/foot",
+            "hi": "चेतावनी संकेत भी मौजूद है: पैर में कमजोरी आए या दर्द नीचे तक फैले"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_meralgia_paresthetica"
+        }
+      ]
+    },
+    {
+      "id": "neck_side_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "neck_side_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Soft, movable tender small bumps on neck side",
+            "hi": "मुख्य रूप से यह है: गर्दन के किनारे हल्की दुखती मुलायम गांठ"
+          },
+          "image": "assets/images/regions/region_neck.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Small, soft, tender pea-to-bean-sized bumps along the side of the neck or under the jaw du",
+            "hi": "जुकाम, गले या दांत के संक्रमण के दौरान गर्दन के किनारे या जबड़े के नीचे मटर के दाने जैसी ह"
+          },
+          "conditionId": "cond_swollen_lymph_nodes"
+        },
+        {
+          "id": "neck_side_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Severe pain swallowing with high fever",
+            "hi": "इसके अधिक करीब: तेज बुखार और निगलने में तीव्र दर्द"
+          },
+          "image": "assets/images/regions/region_neck.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Sharp, severe pain when swallowing, high fever, red swollen tonsils (sometimes with white ",
+            "hi": "निगलने में बहुत तेज दर्द, तेज बुखार, लाल सूजे टॉन्सिल (कभी सफेद धब्बों संग) और गर्दन में द"
+          },
+          "conditionId": "cond_strep_tonsillitis"
+        },
+        {
+          "id": "neck_side_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Lump stays longer than 3 weeks, feels hard/fixed, or comes with night sweats/weight loss",
+            "hi": "चेतावनी संकेत भी मौजूद है: गांठ 3 हफ्ते से ज्यादा रहे, सख्त हो या रात को पसीना व वजन घटे तो डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_swollen_lymph_nodes"
+        }
+      ]
+    },
+    {
+      "id": "neck_side_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "neck_side_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Visible or palpable fullness at lower front neck",
+            "hi": "मुख्य रूप से यह है: गर्दन के निचले सामने हिस्से में उभार"
+          },
+          "image": "assets/images/regions/region_neck.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A painless swelling at the lower front of the neck or persistent neck lump lasting weeks —",
+            "hi": "गर्दन के निचले सामने के हिस्से में बिना दर्द की सूजन या कई हफ्तों से बनी गांठ, कभी थकान या"
+          },
+          "conditionId": "cond_thyroid_evaluation"
+        },
+        {
+          "id": "neck_side_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Soft, movable tender small bumps on neck side",
+            "hi": "इसके अधिक करीब: गर्दन के किनारे हल्की दुखती मुलायम गांठ"
+          },
+          "image": "assets/images/regions/region_neck.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Small, soft, tender pea-to-bean-sized bumps along the side of the neck or under the jaw du",
+            "hi": "जुकाम, गले या दांत के संक्रमण के दौरान गर्दन के किनारे या जबड़े के नीचे मटर के दाने जैसी ह"
+          },
+          "conditionId": "cond_swollen_lymph_nodes"
+        },
+        {
+          "id": "neck_side_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Swelling causes hoarseness, swallowing trouble, or rapid growth",
+            "hi": "चेतावनी संकेत भी मौजूद है: आवाज बदले, निगलने में दिक्कत हो या सूजन तेजी से बढ़े"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_thyroid_evaluation"
+        }
+      ]
+    },
+    {
+      "id": "wb_fatigue_q1_f1",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "wb_fatigue_q1_f1_primary",
+          "label": {
+            "en": "Matches closely: Brief wooziness when standing up",
+            "hi": "मुख्य रूप से यह है: खड़े होते समय हल्का चक्कर"
+          },
+          "image": "assets/images/regions/region_whole_body.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Feeling woozy or lightheaded when standing up quickly, paired with thirst, dry lips, tired",
+            "hi": "अचानक खड़े होने पर हल्का चक्कर, प्यास, होंठ सूखना और गर्मी या कम पानी पीने के बाद थकान।"
+          },
+          "conditionId": "cond_dehydration_fatigue"
+        },
+        {
+          "id": "wb_fatigue_q1_f1_alt",
+          "label": {
+            "en": "Closer to: Persistent tiredness despite sleeping enough",
+            "hi": "इसके अधिक करीब: पूरी नींद के बाद भी लगातार थकान"
+          },
+          "image": "assets/images/regions/region_whole_body.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Ongoing fatigue for weeks, pale inner eyelids/nails, mild breathlessness on stairs, hair f",
+            "hi": "हफ्तों से लगातार थकान, हल्का पीलापन, सीढ़ी चढ़ते ही सांस फूलना, कमजोरी या ध्यान न लगना।"
+          },
+          "conditionId": "cond_anemia_deficiency_eval"
+        },
+        {
+          "id": "wb_fatigue_q1_f1_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Actual fainting, chest pain, fast irregular heartbeat, or persistent dizziness",
+            "hi": "चेतावनी संकेत भी मौजूद है: बेहोशी आए, छाती दर्द हो या चक्कर बना रहे तो तुरंत डॉक्टर को दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_dehydration_fatigue"
+        }
+      ]
+    },
+    {
+      "id": "wb_fatigue_q1_f2",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "wb_fatigue_q1_f2_primary",
+          "label": {
+            "en": "Matches closely: Persistent tiredness despite sleeping enough",
+            "hi": "मुख्य रूप से यह है: पूरी नींद के बाद भी लगातार थकान"
+          },
+          "image": "assets/images/regions/region_whole_body.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Ongoing fatigue for weeks, pale inner eyelids/nails, mild breathlessness on stairs, hair f",
+            "hi": "हफ्तों से लगातार थकान, हल्का पीलापन, सीढ़ी चढ़ते ही सांस फूलना, कमजोरी या ध्यान न लगना।"
+          },
+          "conditionId": "cond_anemia_deficiency_eval"
+        },
+        {
+          "id": "wb_fatigue_q1_f2_alt",
+          "label": {
+            "en": "Closer to: Visible or palpable fullness at lower front neck",
+            "hi": "इसके अधिक करीब: गर्दन के निचले सामने हिस्से में उभार"
+          },
+          "image": "assets/images/regions/region_neck.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "A painless swelling at the lower front of the neck or persistent neck lump lasting weeks —",
+            "hi": "गर्दन के निचले सामने के हिस्से में बिना दर्द की सूजन या कई हफ्तों से बनी गांठ, कभी थकान या"
+          },
+          "conditionId": "cond_thyroid_evaluation"
+        },
+        {
+          "id": "wb_fatigue_q1_f2_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Chest pain, fainting, black stools, or very rapid heartbeat",
+            "hi": "चेतावनी संकेत भी मौजूद है: छाती दर्द, बेहोशी, काला मल या तेज धड़कन हो तो तुरंत दिखाएं"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_anemia_deficiency_eval"
+        }
+      ]
+    },
+    {
+      "id": "wb_fatigue_q1_f3",
+      "type": "singleChoice",
+      "isRedFlagCheck": false,
+      "question": {
+        "en": "Which additional detail best describes what you notice?",
+        "hi": "इनमें से कौन-सा अतिरिक्त विवरण आपकी स्थिति से सबसे अधिक मेल खाता है?"
+      },
+      "subtitle": {
+        "en": "Helps distinguish closely related possibilities.",
+        "hi": "मिलती-जुलती संभावनाओं में अंतर करने में मदद करता है।"
+      },
+      "options": [
+        {
+          "id": "wb_fatigue_q1_f3_primary",
+          "label": {
+            "en": "Matches closely: Unrefreshed waking and afternoon slump",
+            "hi": "मुख्य रूप से यह है: सुबह तरोताजा न लगना और दिन में सुस्ती"
+          },
+          "image": "assets/images/regions/region_whole_body.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Heavy daytime tiredness, brain fog, irritability, tension headaches, and tight shoulders l",
+            "hi": "पर्याप्त नींद न मिलने या लगातार मानसिक तनाव के कारण दिन भर सुस्ती, सिर भारी रहना और चिड़चि"
+          },
+          "conditionId": "cond_stress_burnout"
+        },
+        {
+          "id": "wb_fatigue_q1_f3_alt",
+          "label": {
+            "en": "Closer to: Persistent tiredness despite sleeping enough",
+            "hi": "इसके अधिक करीब: पूरी नींद के बाद भी लगातार थकान"
+          },
+          "image": "assets/images/regions/region_whole_body.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Ongoing fatigue for weeks, pale inner eyelids/nails, mild breathlessness on stairs, hair f",
+            "hi": "हफ्तों से लगातार थकान, हल्का पीलापन, सीढ़ी चढ़ते ही सांस फूलना, कमजोरी या ध्यान न लगना।"
+          },
+          "conditionId": "cond_anemia_deficiency_eval"
+        },
+        {
+          "id": "wb_fatigue_q1_f3_warn",
+          "label": {
+            "en": "Accompanied by warning sign: Fatigue continues over 3–4 weeks despite good sleep, or persistent low mood develops",
+            "hi": "चेतावनी संकेत भी मौजूद है: अच्छी नींद के बाद भी 3–4 हफ्ते थकान रहे तो डॉक्टर से मिलें"
+          },
+          "image": "assets/images/symptoms/sym_fever.webp",
+          "isRedFlag": false,
+          "hint": {
+            "en": "Flags your summary for prompt doctor review",
+            "hi": "डॉक्टर की शीघ्र सलाह के लिए चिह्नित करता है"
+          },
+          "conditionId": "cond_stress_burnout"
         }
       ]
     }

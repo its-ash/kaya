@@ -111,6 +111,7 @@ class AnatomyVisualFrame extends StatelessWidget {
         child: Image.asset(
           assetPath,
           fit: BoxFit.contain,
+          cacheWidth: (size * 2.5).round().clamp(64, 512),
           filterQuality: FilterQuality.medium,
           errorBuilder: (_, _, _) => Icon(
             Icons.healing_rounded,

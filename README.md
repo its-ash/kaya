@@ -1,8 +1,8 @@
-# Triage
+# Kaya
 
 Interactive human body symptom checker with visual zoom and offline English & Hindi decision trees.
 
-**[Website](https://triage.itsash.in)** · **[Download APK](https://github.com/its-ash/triage/releases/latest/download/triage.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://kaya.itsash.in)** · **[Download APK](https://github.com/its-ash/kaya/releases/latest/download/kaya.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -15,8 +15,8 @@ Interactive human body symptom checker with visual zoom and offline English & Hi
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Triage from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/triage/releases/latest/download/triage.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Kaya from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/kaya/releases/latest/download/kaya.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) or newer.
 
@@ -35,7 +35,7 @@ make deploy   # bump version, build, tag, push, GitHub release (see store.mk)
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `triage.apk`. Ash Store and the website pick up the new
+a GitHub release with `kaya.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

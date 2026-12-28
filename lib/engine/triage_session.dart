@@ -23,7 +23,11 @@ class TriageSession extends ChangeNotifier {
   TriageStage _stage = TriageStage.questioning;
 
   PainIntensity _intensity = PainIntensity.moderate;
+  int _painScore = 5;
   SymptomDuration _duration = SymptomDuration.fewDays;
+  SymptomOnset _onset = SymptomOnset.gradual;
+  SymptomCharacter _character = SymptomCharacter.dullPressure;
+  final Set<ClinicalModifier> _modifiers = {};
 
   TriageStage get stage => _stage;
   TreeNode? get currentNode =>
@@ -31,19 +35,19 @@ class TriageSession extends ChangeNotifier {
   List<DecisionStepRecord> get history => List.unmodifiable(_history);
   Condition? get matchedCondition => _matchedCondition;
   AssessmentResult? get result => _result;
+
   PainIntensity get intensity => _intensity;
+  int get painScore => _painScore;
   SymptomDuration get duration => _duration;
+  SymptomOnset get onset => _onset;
+  SymptomCharacter get character => _character;
+  Set<ClinicalModifier> get modifiers => Set.unmodifiable(_modifiers);
 
   bool get canGoBack =>
       _stage == TriageStage.contextRefine || _history.isNotEmpty;
 
-  int get currentStepNumber {
-    if (_stage == TriageStage.contextRefine) return _history.length + 1;
-    if (_stage == TriageStage.completed) return _history.length + 1;
-    return _history.length + 1;
-  }
+  int get currentStepNumber => _history.length + 1;
 
-  /// Estimates total steps remaining along longest remaining path + 1 context step.
   int get estimatedTotalSteps {
     if (_stage == TriageStage.completed) return _history.length + 1;
     if (_stage == TriageStage.contextRefine) return _history.length + 1;
@@ -85,7 +89,6 @@ class TriageSession extends ChangeNotifier {
     if (option.conditionId != null) {
       final cond = kb.conditionById(option.conditionId!)!;
       _matchedCondition = cond;
-      // Zero delay for emergency red flags: jump straight to urgent guidance.
       if (cond.urgency == UrgencyLevel.emergency || option.isRedFlag) {
         _result = AssessmentResult(
           region: region,
@@ -111,8 +114,21 @@ class TriageSession extends ChangeNotifier {
   }
 
   void setIntensity(PainIntensity value) {
-    if (_intensity == value) return;
     _intensity = value;
+    _painScore = switch (value) {
+      PainIntensity.mild => 2,
+      PainIntensity.moderate => 5,
+      PainIntensity.severe => 8,
+    };
+    notifyListeners();
+  }
+
+  void setPainScore(int score) {
+    final clamped = score.clamp(1, 10);
+    _painScore = clamped;
+    _intensity = clamped <= 3
+        ? PainIntensity.mild
+        : (clamped <= 6 ? PainIntensity.moderate : PainIntensity.severe);
     notifyListeners();
   }
 
@@ -122,16 +138,49 @@ class TriageSession extends ChangeNotifier {
     notifyListeners();
   }
 
+  void setOnset(SymptomOnset value) {
+    if (_onset == value) return;
+    _onset = value;
+    notifyListeners();
+  }
+
+  void setCharacter(SymptomCharacter value) {
+    if (_character == value) return;
+    _character = value;
+    notifyListeners();
+  }
+
+  void toggleModifier(ClinicalModifier mod) {
+    if (!_modifiers.remove(mod)) {
+      _modifiers.add(mod);
+    }
+    notifyListeners();
+  }
+
   void completeWithContext() {
     final cond = _matchedCondition;
     if (cond == null) return;
 
     var effective = cond.urgency;
     var escalated = false;
+    final pickedWarnFollowUp = _history.any((s) => s.optionId.endsWith('_warn'));
+    final hasSystemicFlag = _modifiers.contains(ClinicalModifier.feverChills) ||
+        _modifiers.contains(ClinicalModifier.worseBreathing) ||
+        _modifiers.contains(ClinicalModifier.radiating);
+
     if (effective == UrgencyLevel.selfCare &&
         (_intensity == PainIntensity.severe ||
-            _duration == SymptomDuration.overTwoWeeks)) {
+            _painScore >= 8 ||
+            _duration == SymptomDuration.overTwoWeeks ||
+            pickedWarnFollowUp ||
+            hasSystemicFlag)) {
       effective = UrgencyLevel.seeDoctor;
+      escalated = true;
+    } else if (effective == UrgencyLevel.seeDoctor &&
+        _painScore >= 9 &&
+        _onset == SymptomOnset.sudden &&
+        hasSystemicFlag) {
+      effective = UrgencyLevel.urgent;
       escalated = true;
     }
 
@@ -144,14 +193,27 @@ class TriageSession extends ChangeNotifier {
       steps: List.unmodifiable(_history),
       timestamp: DateTime.now(),
       intensity: _intensity,
+      painScore: _painScore,
       duration: _duration,
+      onset: _onset,
+      character: _character,
+      modifiers: Set.unmodifiable(_modifiers),
     );
     _stage = TriageStage.completed;
     notifyListeners();
   }
 
-  /// Steps back one decision; returns false if already at the root question.
   bool goBack() {
+    if (_stage == TriageStage.contextRefine) {
+      if (_history.isEmpty) return false;
+      final last = _history.removeLast();
+      _matchedCondition = null;
+      _result = null;
+      _currentNodeId = last.nodeId;
+      _stage = TriageStage.questioning;
+      notifyListeners();
+      return true;
+    }
     if (_history.isEmpty) return false;
     final last = _history.removeLast();
     _matchedCondition = null;

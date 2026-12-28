@@ -1,33 +1,13 @@
-# Triage
+# Kaya (`com.itsash.kaya`)
 
-Offline bilingual (English & Hindi) interactive human body symptom checker built with Flutter and `../theme`.
+Offline bilingual (English & Hindi) interactive 360° 3D human body symptom checker built with Flutter and `../theme`.
 
-## Overview
+## Features & Architecture
 
-- Users select any region on an interactive front/back 3D human body illustration.
-- Tapping a region smoothly zooms in and presents detailed sub-part hotspots plus zoomed regional anatomy artwork.
-- A deterministic JSON-driven decision tree walks users through illustrated symptom questions, short-circuiting immediately on emergency red flags.
-- Results show matched condition details, reasoning chain, urgency badge, safe home-care tips, doctor warning signs, specialist type, and differential possibilities.
-- Check history is stored locally on device (`SharedPreferences`). No backend or tracking.
-
-## Code layout
-
-- `assets/data/knowledge_base.json`: Full bilingual (`en` + `hi`) body regions, 34 sub-parts, branching decision trees, and 60+ conditions.
-- `assets/images/body/`: Front and back 3D human body illustrations (`body_front.webp`, `body_back.webp`).
-- `assets/images/regions/`: Zoomed regional anatomy visuals (`region_*.webp`).
-- `assets/images/symptoms/`: Visual symptom option cards (`sym_*.webp`).
-- `lib/engine/`: Models, JSON loader, graph validator, and `TriageSession` decision-tree state machine.
-- `lib/l10n/`: `AppLang` (`en`/`hi`), `LocaleController`, and `KayaL10n` UI copy.
-- `lib/widgets/`: `InteractiveBodyMap` (animated `Matrix4` zoom + calibrated polygons/pins), `SubPartSheet`, `SymptomOptionCard`, `UrgencyBadge`.
-- `lib/screens/`: `HomeShell`, `BodyExplorerScreen`, `TriageFlowScreen`, `ResultScreen`, `HistoryScreen`, `GuideScreen`, `ConditionDetailScreen`, `SettingsScreen`.
-
-## Commands
-
-```bash
-make run    # Run on connected Android device
-make test   # flutter analyze && flutter test
-make build  # Release APK
-```
+- `lib/widgets/body_3d_stage.dart` + `lib/widgets/interactive_body_map.dart`: 120 Hz `RepaintBoundary`-isolated 360° rotatable volumetric 3D human anatomy engine with inertia fling, X-Ray internal organ mode (brain, spine, lungs, heart, liver, stomach, kidneys, digestive tract), 3D projected hotspot pins, and HD regional close-up lens toggle.
+- `assets/data/knowledge_base.json`: 11 regions, 60 granular anatomical sub-parts, 113 multi-step branching bilingual (`en` + `hi`) clinical decision-tree nodes, and 103 conditions.
+- `lib/engine/triage_session.dart` + `lib/screens/triage_flow_screen.dart`: Multi-question symptom branching + 5-dimension clinical context interview (1–10 VAS severity slider, duration, onset pattern, symptom character, triggers & systemic modifiers) with automatic clinical urgency escalation.
+- `lib/screens/result_screen.dart` + `lib/state/history_store.dart`: Explainable reasoning path, medicines reference, homemade remedies, warning signs, differential possibilities, and copyable bilingual doctor summary.
 
 ## Release
 

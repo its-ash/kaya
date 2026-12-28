@@ -174,7 +174,9 @@ class ResultScreen extends StatelessWidget {
                         ),
                         if (result.intensity != null)
                           UiChip(
-                            _intensityLabel(result.intensity!, l),
+                            result.painScore != null
+                                ? '${_intensityLabel(result.intensity!, l)} (${result.painScore}/10)'
+                                : _intensityLabel(result.intensity!, l),
                             icon: Icons.speed_rounded,
                             variant: UiChipVariant.soft,
                             status: result.intensity == PainIntensity.severe
@@ -186,6 +188,25 @@ class ResultScreen extends StatelessWidget {
                             _durationLabel(result.duration!, l),
                             icon: Icons.schedule_rounded,
                             variant: UiChipVariant.soft,
+                          ),
+                        if (result.onset != null)
+                          UiChip(
+                            _onsetLabel(result.onset!, l),
+                            icon: Icons.timelapse_rounded,
+                            variant: UiChipVariant.soft,
+                          ),
+                        if (result.character != null)
+                          UiChip(
+                            _characterLabel(result.character!, l),
+                            icon: Icons.bolt_rounded,
+                            variant: UiChipVariant.soft,
+                          ),
+                        for (final mod in result.modifiers)
+                          UiChip(
+                            _modifierLabel(mod, l),
+                            icon: Icons.add_alert_rounded,
+                            variant: UiChipVariant.soft,
+                            status: UiStatus.warning,
                           ),
                       ],
                     ),
@@ -374,6 +395,30 @@ class ResultScreen extends StatelessWidget {
         SymptomDuration.fewDays => l.durFewDays,
         SymptomDuration.oneToTwoWeeks => l.durWeeks,
         SymptomDuration.overTwoWeeks => l.durChronic,
+      };
+
+  static String _onsetLabel(SymptomOnset o, KayaL10n l) => switch (o) {
+        SymptomOnset.sudden => l.onsetSudden,
+        SymptomOnset.gradual => l.onsetGradual,
+        SymptomOnset.episodic => l.onsetEpisodic,
+        SymptomOnset.afterStrain => l.onsetAfterStrain,
+      };
+
+  static String _characterLabel(SymptomCharacter c, KayaL10n l) => switch (c) {
+        SymptomCharacter.sharp => l.charSharp,
+        SymptomCharacter.dullPressure => l.charDull,
+        SymptomCharacter.burningThrobbing => l.charBurning,
+        SymptomCharacter.stiffNumb => l.charStiff,
+      };
+
+  static String _modifierLabel(ClinicalModifier m, KayaL10n l) => switch (m) {
+        ClinicalModifier.worseMovement => l.modMovement,
+        ClinicalModifier.worseBreathing => l.modBreathing,
+        ClinicalModifier.mealRelated => l.modMeals,
+        ClinicalModifier.feverChills => l.modFever,
+        ClinicalModifier.nausea => l.modNausea,
+        ClinicalModifier.dizziness => l.modDizzy,
+        ClinicalModifier.radiating => l.modRadiating,
       };
 }
 

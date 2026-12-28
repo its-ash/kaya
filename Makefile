@@ -1,4 +1,4 @@
-STORE_ID := triage
+STORE_ID := kaya
 
 .PHONY: run build clean test
 
@@ -16,10 +16,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/kaya.apk
+EXTRA_ASSETS := dist/triage.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/kaya.apk
+	@mkdir -p dist && cp "$(APK)" dist/triage.apk
 
 include store.mk

@@ -301,8 +301,29 @@ class _ContextStepBody extends StatelessWidget {
         ),
         const SizedBox(height: UiSpace.xl),
 
-        Text(l10n.intensityLabel, style: context.text.titleSmall),
-        const SizedBox(height: UiSpace.sm),
+        // 1. Severity Scale (1..10) + Mild/Moderate/Severe cards
+        Row(
+          children: [
+            Expanded(
+              child: Text(l10n.intensityLabel, style: context.text.titleSmall),
+            ),
+            const SizedBox(width: UiSpace.xs),
+            UiStatusPill(
+              '${session.painScore} / 10',
+              status: session.painScore >= 7
+                  ? UiStatus.danger
+                  : (session.painScore >= 4 ? UiStatus.warning : UiStatus.success),
+            ),
+          ],
+        ),
+        Slider(
+          value: session.painScore.toDouble(),
+          min: 1,
+          max: 10,
+          divisions: 9,
+          label: '${session.painScore}/10',
+          onChanged: (v) => session.setPainScore(v.round()),
+        ),
         UiChoiceCards<PainIntensity>(
           options: [
             UiChoice(
@@ -332,6 +353,7 @@ class _ContextStepBody extends StatelessWidget {
         ),
         const SizedBox(height: UiSpace.xl),
 
+        // 2. Duration
         Text(l10n.durationLabel, style: context.text.titleSmall),
         const SizedBox(height: UiSpace.sm),
         UiChoiceChips<SymptomDuration>(
@@ -346,6 +368,70 @@ class _ContextStepBody extends StatelessWidget {
             HapticFeedback.selectionClick();
             session.setDuration(v);
           },
+        ),
+        const SizedBox(height: UiSpace.xl),
+
+        // 3. Onset Pattern
+        Text(l10n.onsetLabel, style: context.text.titleSmall),
+        const SizedBox(height: UiSpace.sm),
+        UiChoiceChips<SymptomOnset>(
+          options: [
+            UiChoice(SymptomOnset.sudden, l10n.onsetSudden),
+            UiChoice(SymptomOnset.gradual, l10n.onsetGradual),
+            UiChoice(SymptomOnset.episodic, l10n.onsetEpisodic),
+            UiChoice(SymptomOnset.afterStrain, l10n.onsetAfterStrain),
+          ],
+          value: session.onset,
+          onChanged: (v) {
+            HapticFeedback.selectionClick();
+            session.setOnset(v);
+          },
+        ),
+        const SizedBox(height: UiSpace.xl),
+
+        // 4. Symptom Character
+        Text(l10n.characterLabel, style: context.text.titleSmall),
+        const SizedBox(height: UiSpace.sm),
+        UiChoiceChips<SymptomCharacter>(
+          options: [
+            UiChoice(SymptomCharacter.sharp, l10n.charSharp),
+            UiChoice(SymptomCharacter.dullPressure, l10n.charDull),
+            UiChoice(SymptomCharacter.burningThrobbing, l10n.charBurning),
+            UiChoice(SymptomCharacter.stiffNumb, l10n.charStiff),
+          ],
+          value: session.character,
+          onChanged: (v) {
+            HapticFeedback.selectionClick();
+            session.setCharacter(v);
+          },
+        ),
+        const SizedBox(height: UiSpace.xl),
+
+        // 5. Triggers & Accompanying Signs (multi-select)
+        Text(l10n.modifiersLabel, style: context.text.titleSmall),
+        const SizedBox(height: UiSpace.sm),
+        Wrap(
+          spacing: UiSpace.xs,
+          runSpacing: UiSpace.xs,
+          children: [
+            for (final (mod, label) in [
+              (ClinicalModifier.worseMovement, l10n.modMovement),
+              (ClinicalModifier.worseBreathing, l10n.modBreathing),
+              (ClinicalModifier.mealRelated, l10n.modMeals),
+              (ClinicalModifier.feverChills, l10n.modFever),
+              (ClinicalModifier.nausea, l10n.modNausea),
+              (ClinicalModifier.dizziness, l10n.modDizzy),
+              (ClinicalModifier.radiating, l10n.modRadiating),
+            ])
+              FilterChip(
+                label: Text(label),
+                selected: session.modifiers.contains(mod),
+                onSelected: (_) {
+                  HapticFeedback.selectionClick();
+                  session.toggleModifier(mod);
+                },
+              ),
+          ],
         ),
       ],
     );

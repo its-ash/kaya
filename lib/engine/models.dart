@@ -131,6 +131,57 @@ enum SymptomDuration {
       );
 }
 
+enum SymptomOnset {
+  sudden('sudden'),
+  gradual('gradual'),
+  episodic('episodic'),
+  afterStrain('afterStrain');
+
+  const SymptomOnset(this.wire);
+  final String wire;
+
+  static SymptomOnset fromWire(String? w) => SymptomOnset.values.firstWhere(
+        (e) => e.wire == w,
+        orElse: () => SymptomOnset.gradual,
+      );
+}
+
+enum SymptomCharacter {
+  sharp('sharp'),
+  dullPressure('dullPressure'),
+  burningThrobbing('burningThrobbing'),
+  stiffNumb('stiffNumb');
+
+  const SymptomCharacter(this.wire);
+  final String wire;
+
+  static SymptomCharacter fromWire(String? w) =>
+      SymptomCharacter.values.firstWhere(
+        (e) => e.wire == w,
+        orElse: () => SymptomCharacter.dullPressure,
+      );
+}
+
+enum ClinicalModifier {
+  worseMovement('worseMovement'),
+  worseBreathing('worseBreathing'),
+  mealRelated('mealRelated'),
+  feverChills('feverChills'),
+  nausea('nausea'),
+  dizziness('dizziness'),
+  radiating('radiating');
+
+  const ClinicalModifier(this.wire);
+  final String wire;
+
+  static ClinicalModifier? tryFromWire(String w) {
+    for (final m in ClinicalModifier.values) {
+      if (m.wire == w) return m;
+    }
+    return null;
+  }
+}
+
 class NormPoint {
   const NormPoint(this.x, this.y);
 
@@ -430,7 +481,11 @@ class AssessmentResult {
     required this.steps,
     required this.timestamp,
     this.intensity,
+    this.painScore,
     this.duration,
+    this.onset,
+    this.character,
+    this.modifiers = const {},
   });
 
   final BodyRegion region;
@@ -441,7 +496,11 @@ class AssessmentResult {
   final List<DecisionStepRecord> steps;
   final DateTime timestamp;
   final PainIntensity? intensity;
+  final int? painScore;
   final SymptomDuration? duration;
+  final SymptomOnset? onset;
+  final SymptomCharacter? character;
+  final Set<ClinicalModifier> modifiers;
 }
 
 class SavedCheck {
@@ -455,7 +514,11 @@ class SavedCheck {
     required this.escalatedByContext,
     required this.selectedOptionIds,
     this.intensityWire,
+    this.painScore,
     this.durationWire,
+    this.onsetWire,
+    this.characterWire,
+    this.modifierWires = const [],
   });
 
   factory SavedCheck.fromResult(AssessmentResult r) => SavedCheck(
@@ -469,7 +532,11 @@ class SavedCheck {
         selectedOptionIds:
             r.steps.map((s) => s.optionId).toList(growable: false),
         intensityWire: r.intensity?.wire,
+        painScore: r.painScore,
         durationWire: r.duration?.wire,
+        onsetWire: r.onset?.wire,
+        characterWire: r.character?.wire,
+        modifierWires: r.modifiers.map((m) => m.wire).toList(growable: false),
       );
 
   factory SavedCheck.fromJson(Map<String, dynamic> json) => SavedCheck(
@@ -483,7 +550,12 @@ class SavedCheck {
         selectedOptionIds:
             (json['selectedOptionIds'] as List).cast<String>(),
         intensityWire: json['intensityWire'] as String?,
+        painScore: (json['painScore'] as num?)?.toInt(),
         durationWire: json['durationWire'] as String?,
+        onsetWire: json['onsetWire'] as String?,
+        characterWire: json['characterWire'] as String?,
+        modifierWires:
+            (json['modifierWires'] as List?)?.cast<String>() ?? const [],
       );
 
   final String id;
@@ -495,7 +567,11 @@ class SavedCheck {
   final bool escalatedByContext;
   final List<String> selectedOptionIds;
   final String? intensityWire;
+  final int? painScore;
   final String? durationWire;
+  final String? onsetWire;
+  final String? characterWire;
+  final List<String> modifierWires;
 
   DateTime get timestamp => DateTime.fromMillisecondsSinceEpoch(timestampMs);
   UrgencyLevel get effectiveUrgency =>
@@ -504,6 +580,12 @@ class SavedCheck {
       intensityWire == null ? null : PainIntensity.fromWire(intensityWire);
   SymptomDuration? get duration =>
       durationWire == null ? null : SymptomDuration.fromWire(durationWire);
+  SymptomOnset? get onset =>
+      onsetWire == null ? null : SymptomOnset.fromWire(onsetWire);
+  SymptomCharacter? get character =>
+      characterWire == null ? null : SymptomCharacter.fromWire(characterWire);
+  Set<ClinicalModifier> get modifiers =>
+      modifierWires.map(ClinicalModifier.tryFromWire).whereType<ClinicalModifier>().toSet();
 
   Map<String, dynamic> toJson() => {
         'id': id,
@@ -515,6 +597,10 @@ class SavedCheck {
         'escalatedByContext': escalatedByContext,
         'selectedOptionIds': selectedOptionIds,
         if (intensityWire != null) 'intensityWire': intensityWire,
+        if (painScore != null) 'painScore': painScore,
         if (durationWire != null) 'durationWire': durationWire,
+        if (onsetWire != null) 'onsetWire': onsetWire,
+        if (characterWire != null) 'characterWire': characterWire,
+        if (modifierWires.isNotEmpty) 'modifierWires': modifierWires,
       };
 }

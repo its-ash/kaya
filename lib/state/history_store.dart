@@ -69,10 +69,23 @@ class HistoryStore extends ChangeNotifier {
       ..writeln('${l.t('Care Level', 'देखभाल स्तर')}: ${_urgencyText(r.effectiveUrgency, l)}')
       ..writeln('${l.t('Specialist', 'विशेषज्ञ')}: ${r.condition.specialist.of(lang)}');
     if (r.intensity != null) {
-      buf.writeln('${l.t('Intensity', 'तीव्रता')}: ${_intensityText(r.intensity!, l)}');
+      final scoreStr = r.painScore != null ? ' (${r.painScore}/10)' : '';
+      buf.writeln('${l.t('Intensity', 'तीव्रता')}: ${_intensityText(r.intensity!, l)}$scoreStr');
     }
     if (r.duration != null) {
       buf.writeln('${l.t('Duration', 'अवधि')}: ${_durationText(r.duration!, l)}');
+    }
+    if (r.onset != null) {
+      buf.writeln('${l.t('Onset', 'शुरुआत')}: ${_onsetText(r.onset!, l)}');
+    }
+    if (r.character != null) {
+      buf.writeln('${l.t('Character', 'स्वरूप')}: ${_characterText(r.character!, l)}');
+    }
+    if (r.modifiers.isNotEmpty) {
+      buf.writeln(
+        '${l.t('Triggers & Associated Signs', 'अन्य लक्षण व कारण')}: '
+        '${r.modifiers.map((m) => _modifierText(m, l)).join(', ')}',
+      );
     }
     if (r.steps.isNotEmpty) {
       buf.writeln('${l.t('Selected Symptoms', 'चुने गए लक्षण')}:');
@@ -108,5 +121,29 @@ class HistoryStore extends ChangeNotifier {
         SymptomDuration.fewDays => l.durFewDays,
         SymptomDuration.oneToTwoWeeks => l.durWeeks,
         SymptomDuration.overTwoWeeks => l.durChronic,
+      };
+
+  static String _onsetText(SymptomOnset o, KayaL10n l) => switch (o) {
+        SymptomOnset.sudden => l.onsetSudden,
+        SymptomOnset.gradual => l.onsetGradual,
+        SymptomOnset.episodic => l.onsetEpisodic,
+        SymptomOnset.afterStrain => l.onsetAfterStrain,
+      };
+
+  static String _characterText(SymptomCharacter c, KayaL10n l) => switch (c) {
+        SymptomCharacter.sharp => l.charSharp,
+        SymptomCharacter.dullPressure => l.charDull,
+        SymptomCharacter.burningThrobbing => l.charBurning,
+        SymptomCharacter.stiffNumb => l.charStiff,
+      };
+
+  static String _modifierText(ClinicalModifier m, KayaL10n l) => switch (m) {
+        ClinicalModifier.worseMovement => l.modMovement,
+        ClinicalModifier.worseBreathing => l.modBreathing,
+        ClinicalModifier.mealRelated => l.modMeals,
+        ClinicalModifier.feverChills => l.modFever,
+        ClinicalModifier.nausea => l.modNausea,
+        ClinicalModifier.dizziness => l.modDizzy,
+        ClinicalModifier.radiating => l.modRadiating,
       };
 }

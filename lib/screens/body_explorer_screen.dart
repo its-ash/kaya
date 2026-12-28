@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:theme/theme.dart';
@@ -28,17 +26,8 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
   BodyView _view = BodyView.front;
   BodyRegion? _selectedRegion;
   bool _showDetailLens = false;
-  Timer? _lensTimer;
-
-  @override
-  void dispose() {
-    _lensTimer?.cancel();
-    super.dispose();
-  }
 
   void _selectRegion(BodyRegion region) {
-    _lensTimer?.cancel();
-    // Auto-flip to Back view if user picked Back from quick chips while on Front
     var nextView = _view;
     if (!region.isWholeBody && !region.supportsView(_view)) {
       nextView = region.supportsView(BodyView.back)
@@ -46,24 +35,17 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
           : BodyView.front;
     }
 
+    // Keep the rotatable 3D zoomed model active first so users can spin and
+    // explore all 3D sub-part pins around the region, with instant 1-tap toggle
+    // to the HD Anatomy Lens (except whole_body which opens its visual panel).
     setState(() {
       _view = nextView;
       _selectedRegion = region;
       _showDetailLens = region.isWholeBody;
     });
-
-    // Let the smooth 3D body Matrix4 zoom complete, then cross-fade into the
-    // detailed internal regional anatomy lens.
-    if (!region.isWholeBody) {
-      _lensTimer = Timer(const Duration(milliseconds: 440), () {
-        if (!mounted || _selectedRegion?.id != region.id) return;
-        setState(() => _showDetailLens = true);
-      });
-    }
   }
 
   void _resetZoom() {
-    _lensTimer?.cancel();
     HapticFeedback.lightImpact();
     setState(() {
       _selectedRegion = null;
@@ -108,7 +90,6 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            // Top bar: Search pill or Zoom Breadcrumbs
             if (selected == null) ...[
               _SearchPromptBar(
                 hint: l.searchBodyHint,
@@ -117,39 +98,27 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
               const SizedBox(height: UiSpace.sm),
               Row(
                 children: [
-                  UiSegmentedControl<BodyView>(
-                    [
-                      UiSegment(
-                        BodyView.front,
-                        label: l.frontView,
-                        icon: Icons.person_outline_rounded,
-                      ),
-                      UiSegment(
-                        BodyView.back,
-                        label: l.backView,
-                        icon: Icons.accessibility_new_rounded,
-                      ),
-                    ],
-                    value: _view,
-                    size: UiSize.sm,
-                    onChanged: (v) {
-                      HapticFeedback.selectionClick();
-                      setState(() => _view = v);
-                    },
-                  ),
-                  const SizedBox(width: UiSpace.sm),
+                  Icon(Icons.swipe_rounded, size: 16, color: colors.accent),
+                  const SizedBox(width: 6),
                   Expanded(
-                    child: Align(
-                      alignment: Alignment.centerRight,
-                      child: UiChip(
-                        l.wholeBodyShort,
-                        icon: Icons.thermostat_rounded,
-                        variant: UiChipVariant.soft,
-                        status: UiStatus.accent,
-                        size: UiSize.md,
-                        onTap: () => _selectRegion(kb.wholeBodyRegion),
+                    child: Text(
+                      l.t(
+                        'Drag to rotate 360° in 3D • Tap any part to zoom',
+                        '3D में 360° घुमाने के लिए ड्रैग करें • ज़ूम करने हेतु टैप करें',
                       ),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: context.text.bodySmall?.copyWith(color: colors.textMuted),
                     ),
+                  ),
+                  const SizedBox(width: UiSpace.xs),
+                  UiChip(
+                    l.wholeBodyShort,
+                    icon: Icons.thermostat_rounded,
+                    variant: UiChipVariant.soft,
+                    status: UiStatus.accent,
+                    size: UiSize.sm,
+                    onTap: () => _selectRegion(kb.wholeBodyRegion),
                   ),
                 ],
               ),
@@ -164,6 +133,11 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
                       },
                     ),
                   ),
+                  UiStatusPill(
+                    '${selected.subParts.length} ${l.subPartsCountSuffix}',
+                    status: UiStatus.accent,
+                  ),
+                  const SizedBox(width: UiSpace.xs),
                   UiButton(
                     l.resetZoom,
                     icon: Icons.zoom_out_map_rounded,
@@ -176,7 +150,7 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
             ],
             const SizedBox(height: UiSpace.sm),
 
-            // Interactive Zoomable 3D Body / Regional Anatomy Stage
+            // 360° Rotatable 3D Human Body / Regional Anatomy Stage
             Expanded(
               flex: selected == null ? 6 : 5,
               child: InteractiveBodyMap(
@@ -193,34 +167,20 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
                   HapticFeedback.selectionClick();
                   setState(() => _showDetailLens = !_showDetailLens);
                 },
+                onViewChanged: (v) {
+                  if (_view != v && mounted) {
+                    setState(() => _view = v);
+                  }
+                },
               ),
             ),
 
             const SizedBox(height: UiSpace.sm),
 
-            // Bottom contextual panel: quick region chips OR zoomed sub-part picker
+            // Bottom contextual panel: quick region chips OR granular sub-parts list
             if (selected == null) ...[
-              Row(
-                children: [
-                  Icon(
-                    Icons.touch_app_rounded,
-                    size: 16,
-                    color: colors.accent,
-                  ),
-                  const SizedBox(width: UiSpace.xs),
-                  Expanded(
-                    child: Text(
-                      l.tapBodyHint,
-                      style: context.text.bodySmall?.copyWith(
-                        color: colors.textMuted,
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-              const SizedBox(height: UiSpace.xs),
               SizedBox(
-                height: 40,
+                height: 38,
                 child: ListView.separated(
                   scrollDirection: Axis.horizontal,
                   itemCount: kb.regions.length,
@@ -228,7 +188,7 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
                   itemBuilder: (context, i) {
                     final r = kb.regions[i];
                     return UiChip(
-                      r.name.of(lang),
+                      '${r.name.of(lang)} (${r.subParts.length})',
                       variant: UiChipVariant.outline,
                       size: UiSize.md,
                       onTap: () => _selectRegion(r),
@@ -237,11 +197,18 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
                 ),
               ),
             ] else ...[
-              Text(
-                l.zoomInstruction,
-                style: context.text.labelMedium?.copyWith(
-                  color: colors.textMuted,
-                ),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Expanded(
+                    child: Text(
+                      '${selected.subtitle.of(lang)} • ${l.zoomInstruction}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: context.text.labelMedium?.copyWith(color: colors.textMuted),
+                    ),
+                  ),
+                ],
               ),
               const SizedBox(height: UiSpace.xs),
               Expanded(
@@ -249,8 +216,7 @@ class _BodyExplorerScreenState extends State<BodyExplorerScreen> {
                 child: ListView.separated(
                   padding: const EdgeInsets.only(bottom: UiSpace.xs),
                   itemCount: selected.subParts.length,
-                  separatorBuilder: (_, _) =>
-                      const SizedBox(height: UiSpace.xs),
+                  separatorBuilder: (_, _) => const SizedBox(height: UiSpace.xs),
                   itemBuilder: (context, i) {
                     final sp = selected.subParts[i];
                     return _SubPartRowCard(
@@ -329,6 +295,12 @@ class _SubPartRowCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = context.colors;
+    final sideLabel = switch (subPart.view) {
+      'back' => lang == AppLang.hi ? 'पीछे' : 'Posterior',
+      'whole' => lang == AppLang.hi ? 'सामान्य' : 'Systemic',
+      _ => lang == AppLang.hi ? 'आगे' : 'Anterior',
+    };
+
     return Material(
       color: colors.surface,
       borderRadius: BorderRadius.circular(UiRadius.lg),
@@ -358,13 +330,25 @@ class _SubPartRowCard extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      subPart.name.of(lang),
-                      style: context.text.titleSmall,
+                    Row(
+                      children: [
+                        Flexible(
+                          child: Text(
+                            subPart.name.of(lang),
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: context.text.titleSmall,
+                          ),
+                        ),
+                        const SizedBox(width: 6),
+                        UiStatusPill(sideLabel, status: UiStatus.neutral),
+                      ],
                     ),
                     const SizedBox(height: 2),
                     Text(
                       subPart.hint.of(lang),
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
                       style: context.text.bodySmall?.copyWith(
                         color: colors.textSubtle,
                       ),
@@ -372,9 +356,10 @@ class _SubPartRowCard extends StatelessWidget {
                   ],
                 ),
               ),
+              const SizedBox(width: 6),
               Icon(
                 Icons.arrow_forward_ios_rounded,
-                size: 16,
+                size: 15,
                 color: colors.textSubtle,
               ),
             ],

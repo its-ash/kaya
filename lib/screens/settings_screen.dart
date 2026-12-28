@@ -90,7 +90,7 @@ class SettingsScreen extends StatelessWidget {
               // Standard workspace sections in exact required order
               const UiAppearanceSection(),
               const UiGap(UiSpace.lg),
-              const UiUpdateSection(storeId: 'triage'),
+              const UiUpdateSection(storeId: 'kaya'),
             ],
           ),
         );

@@ -50,7 +50,7 @@ class KayaL10n {
 
   String t(String en, String hi) => isHi ? hi : en;
 
-  String get appName => t('Triage', 'काया');
+  String get appName => t('Kaya', 'काया');
   String get tabCheck => t('Body Check', 'शरीर जांच');
   String get tabHistory => t('History', 'इतिहास');
   String get tabGuide => t('Guide', 'गाइड');
@@ -122,6 +122,30 @@ class KayaL10n {
   String get durFewDays => t('2–6 days', '2–6 दिन');
   String get durWeeks => t('1–2 weeks', '1–2 सप्ताह');
   String get durChronic => t('Over 2 weeks', '2 सप्ताह से अधिक');
+
+  String get onsetLabel => t('How did it start?', 'यह कैसे शुरू हुआ?');
+  String get onsetSudden => t('Sudden (minutes)', 'अचानक (मिनटों में)');
+  String get onsetGradual => t('Gradual build-up', 'धीरे-धीरे बढ़ा');
+  String get onsetEpisodic => t('Comes & goes', 'आता-जाता रहता है');
+  String get onsetAfterStrain => t('After injury / strain', 'चोट या खिंचाव के बाद');
+
+  String get characterLabel => t('How does it feel?', 'यह कैसा महसूस होता है?');
+  String get charSharp => t('Sharp / Stabbing', 'तीखा / चुभने वाला');
+  String get charDull => t('Dull / Heavy pressure', 'भारीपन / दबाव');
+  String get charBurning => t('Burning / Throbbing', 'जलन / धड़कता दर्द');
+  String get charStiff => t('Stiff / Tingling / Numb', 'जकड़न / झुनझुनी');
+
+  String get modifiersLabel => t(
+        'Triggers & accompanying signs (select any)',
+        'बढ़ाने वाले कारण व अन्य लक्षण (जो लागू हों चुनें)',
+      );
+  String get modMovement => t('Worse with movement', 'हिलने-डुलने से बढ़ता है');
+  String get modBreathing => t('Worse on deep breath', 'गहरी सांस लेने पर बढ़ता है');
+  String get modMeals => t('Linked to meals', 'खाने से जुड़ा');
+  String get modFever => t('Fever or chills', 'बुखार या ठंड लगना');
+  String get modNausea => t('Nausea', 'मतली / जी मिचलाना');
+  String get modDizzy => t('Dizziness', 'चक्कर आना');
+  String get modRadiating => t('Spreads to nearby area', 'आसपास के हिस्से में फैलता है');
 
   String get urgencySelfCare => t('Self-Care Usually Helps', 'घरेलू देखभाल उपयोगी');
   String get urgencySeeDoctor => t('See a Doctor Soon', 'जल्द डॉक्टर को दिखाएं');

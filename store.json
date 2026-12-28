@@ -1,11 +1,11 @@
 {
-  "id": "triage",
-  "name": "Triage",
-  "repo": "its-ash/triage",
+  "id": "kaya",
+  "name": "Kaya",
+  "repo": "its-ash/kaya",
   "package": "com.itsash.kaya",
-  "tagline": "Interactive human body symptom checker with visual zoom and offline English & Hindi decision trees.",
-  "description": "Triage is an offline-first interactive symptom checker in English and Hindi. Tap any region on the 3D human body (front or back) to zoom smoothly into sub-parts, answer guided visual symptom questions through a structured decision tree, and view clear explanations, safe home care tips, specialist recommendations, and emergency red-flag alerts. All checks stay private on your device.",
+  "tagline": "Interactive 360° 3D body symptom checker with X-Ray organs, 60 sub-parts, and bilingual EN/HI clinical guidance.",
+  "description": "Kaya is an offline bilingual (English & Hindi) 3D human body symptom checker. Rotate the volumetric 3D body 360° with X-Ray organ view, tap any region to zoom into 60 granular anatomical sub-parts, answer multi-step clinical questions and a 5-dimension symptom profile (1–10 pain scale, duration, onset, character, triggers & associated signs), and get clear urgency guidance, medicines reference, homemade remedies, warning signs, and a copyable doctor summary—100% offline and private.",
   "category": "Health",
   "icon": "assets/icon/logo-1024.png",
-  "homepage": "https://triage.itsash.in/"
+  "homepage": "https://kaya.itsash.in/"
 }

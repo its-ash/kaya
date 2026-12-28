@@ -175,7 +175,11 @@ class KnowledgeBase {
       steps: steps,
       timestamp: saved.timestamp,
       intensity: saved.intensity,
+      painScore: saved.painScore,
       duration: saved.duration,
+      onset: saved.onset,
+      character: saved.character,
+      modifiers: saved.modifiers,
     );
   }
 
